@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html xml:lang="pl" lang="pl" dir="ltr" xmlns="http://www.w3.org/1999/xhtml">
+<head dir="ltr" lang="pl">
+	<title>Drzewo genealogiczne - Osoby</title>
+	<meta charset="UTF-8" />
+	<meta name ="viewport" content="width=device-width, height=device-height, initial-scale=1.0, minimum-scale=0.5, maximum-scale=10.0, user-scalable=yes" />
+	<meta name ="apple-mobile-web-app-capable" content="yes" />
+	<meta name="generator" content="Gramps 6.0.6 http://gramps-project.org/" />
+	<meta name="author" content="" />
+	<meta name="robots" content="noindex" />
+	<meta name="googlebot" content="noindex" />
+	<link href="images/favicon2.ico" rel="shortcut icon" type="image/x-icon" />
+	<link href="css/ancestortree.css" media="screen" rel="stylesheet" type="text/css" />
+	<link href="css/narrative-print.css" media="print" rel="stylesheet" type="text/css" />
+	<link href="css/narrative-screen.css" media="screen" rel="stylesheet" type="text/css" />
+	<link href="css/Basic-Ash.css" media="screen" rel="alternate stylesheet" title="Podstawowy - Popielaty" type="text/css" />
+	<link href="css/Basic-Blue.css" media="screen" rel="alternate stylesheet" title="Podstawowy - niebieski" type="text/css" />
+	<link href="css/Basic-Cypress.css" media="screen" rel="alternate stylesheet" title="Podstawowy - Cyprysowy" type="text/css" />
+	<link href="css/Basic-Lilac.css" media="screen" rel="alternate stylesheet" title="Podstawowy - Liliowy" type="text/css" />
+	<link href="css/Basic-Peach.css" media="screen" rel="alternate stylesheet" title="Podstawowy - Brzoskwiniowy" type="text/css" />
+	<link href="css/Basic-Spruce.css" media="screen" rel="alternate stylesheet" title="Podstawowy - Świerkowy" type="text/css" />
+	<link href="css/Mainz.css" media="screen" rel="alternate stylesheet" title="Moguncja" type="text/css" />
+	<link href="css/Nebraska.css" media="screen" rel="alternate stylesheet" title="Nebraska" type="text/css" />
+	<script>function navFunction() { var x = document.getElementById("dropmenu"); if (x.className === "nav") { x.className += " responsive"; } else { x.className = "nav"; } }</script>
+</head>
+<body dir="ltr">
+	<div id="outerwrapper">
+		<div class="ltr" id="header">
+			<button href="javascript:void(0);" class="navIcon" onclick="navFunction()">&#8801;</button>
+			<h1 class="nav" id="SiteTitle">Drzewo genealogiczne</h1>
+		</div>
+		<div class="wrappernav ltr" id="nav" role="navigation">
+			<div class="container">
+				<ul class="nav" id="dropmenu">
+					<li><a href="index.html" title="Strona startowa">Strona startowa</a></li>
+					<li class = "CurrentSection"><a href="individuals.html" title="Osoby">Osoby</a></li>
+					<li><a href="surnames.html" title="Nazwiska">Nazwiska</a></li>
+					<li><a href="heatmaps.html" title="Mapy cieplne">Mapy cieplne</a></li>
+					<li><a href="sources.html" title="Źródła">Źródła</a></li>
+					<li><a href="repositories.html" title="Repozytoria">Repozytoria</a></li>
+					<li><a href="updates.html" title="Aktualizacje">Aktualizacje</a></li>
+				</ul>
+			</div>
+		</div>
+		<button id="gototop" onclick="GoToTop()" title="Przejdź na górę">
+			<svg class="triangle" viewBox="0 0 100 100">
+				<polygon points="0,100 100,100, 50,10">
+				</polygon>
+			</svg>
+		</button>
+	
+<script>
+//Get the button
+var gototop = document.getElementById("gototop");
+
+// When the user scrolls down 200px from the top of the document,
+// show the button
+window.onscroll = function() {scroll()};
+
+function scroll() {
+  if (document.body.scrollTop > 200 ||
+      document.documentElement.scrollTop > 200) {
+    gototop.style.display = "block";
+  } else {
+    gototop.style.display = "none";
+  }
+}
+
+// When the user clicks on the button, scroll to the top of the document
+function GoToTop() {
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
+}
+</script>
+
+		<div class="content" id="Individuals">
+			<p id="description">
+			Ta strona zawiera spis wszystkich osób w bazie, posortowanych według ich nazwisk. Wybranie imienia osoby przeniesie Cię do strony poświęconej tej osobie.
+			</p>
+			<div id="ltr">
+				<ul class="ltr">
+					<li><a href="individuals.html" title="Alphabet Menu: …">…</a></li>
+					<li><a href="individuals1.html" title="Alphabet Menu: A">A</a></li>
+					<li><a href="individuals2.html" title="Alphabet Menu: B">B</a></li>
+					<li><a href="individuals3.html" title="Alphabet Menu: C">C</a></li>
+					<li><a href="individuals4.html" title="Alphabet Menu: D">D</a></li>
+					<li><a href="individuals5.html" title="Alphabet Menu: F">F</a></li>
+					<li><a href="individuals6.html" title="Alphabet Menu: G">G</a></li>
+					<li><a href="individuals7.html" title="Alphabet Menu: H">H</a></li>
+					<li><a href="individuals8.html" title="Alphabet Menu: J">J</a></li>
+					<li><a href="individuals9.html" title="Alphabet Menu: K">K</a></li>
+					<li><a href="individuals10.html" title="Alphabet Menu: L">L</a></li>
+					<li><a href="individuals11.html" title="Alphabet Menu: Ł">Ł</a></li>
+					<li class = "CurrentSection"><a href="individuals12.html" title="Alphabet Menu: M">M</a></li>
+					<li><a href="individuals13.html" title="Alphabet Menu: N">N</a></li>
+					<li><a href="individuals14.html" title="Alphabet Menu: P">P</a></li>
+					<li><a href="individuals15.html" title="Alphabet Menu: R">R</a></li>
+					<li><a href="individuals16.html" title="Alphabet Menu: S">S</a></li>
+					<li><a href="individuals17.html" title="Alphabet Menu: T">T</a></li>
+					<li><a href="individuals18.html" title="Alphabet Menu: U">U</a></li>
+					<li><a href="individuals19.html" title="Alphabet Menu: W">W</a></li>
+					<li><a href="individuals20.html" title="Alphabet Menu: Z">Z</a></li>
+				</ul>
+			</div>
+			<table class="infolist primobjlist IndividualList ltr">
+				<thead>
+					<tr>
+						<th class="ColumnSurname">Grupuj jako</th>
+						<th class="ColumnName">Nazwa</th>
+						<th class="ColumnDate">Narodziny</th>
+						<th class="ColumnDate">Śmierć</th>
+						<th class="ColumnPartner">Partner</th>
+						<th class="ColumnParents">Rodzice</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr class = "BeginSurname">
+						<td class="ColumnSurname"><a name="M" title="Surnames Madejczyk, Adam beginning with letter M">M</a></td>
+						<td class="ColumnName">
+							<a href="ppl/8/f/ea0f754a2545219aa341b4755f8.html">Madejczyk, Adam</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/3/0/ea0f75736a26ec04d2245ab3603.html">Zdeb, Agnieszka</a>
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/6/b/ea045a89ea45bd9193744f700b6.html">Madejczyk, Baltazar</a>
+						</td>
+						<td class="ColumnBirth">1756</td>
+						<td class="ColumnDeath">1830-10-07</td>
+						<td class="ColumnPartner">
+							<a href="ppl/9/0/ea045ae9e96293bd6a8865d9d09.html">Ciasnocha, Magdalena,</a>
+							<a href="ppl/3/b/ea0f67b1ca73cadf2f633afc3b3.html">Pachowicz, Jadwiga</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Madejczyk, Adam</span>
+							<span class="mother">Zdeb, Agnieszka</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/e/d/e7a5a0cd700224a7035269bade.html">Madejczyk, Franciszka</a>
+						</td>
+						<td class="ColumnBirth">1851-04-02</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/7/c/e7a59eb7e7dcfe589c763db6c7.html">Fatyga, Florian</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Madejczyk, Tomasz</span>
+							<span class="mother">Stopińska, Katarzyna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/0/4/e990586d4f78fc2ad72c840540.html">Madejczyk, Tomasz</a>
+						</td>
+						<td class="ColumnBirth">między 1816 a 1822</td>
+						<td class="ColumnDeath">po 1872-02-05</td>
+						<td class="ColumnPartner">
+							<a href="ppl/f/3/e99059391d84432f7b2411c873f.html">Stopińska, Katarzyna</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Madejczyk, Baltazar</span>
+							<span class="mother">Ciasnocha, Magdalena</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/4/0/e5e47fa8036bf1720486594604.html">Magiera</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/f/b/e5e47fa7fdc31d13479feb59fbf.html">Chruszcz, Polde (od Leopolde?) Tante</a>
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/2/a/1052b0e6db2f7c2c97fbc63ae6a2.html">Malharczyk, Agatha</a>
+						</td>
+						<td class="ColumnBirth">1747-02-05</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Marceli</span>
+							<span class="mother">, Łucja</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/3/3/1052b08949511b8bf6389a2ad33.html">Malharczyk, Anna</a>
+						</td>
+						<td class="ColumnBirth">1754-06-09</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Marceli</span>
+							<span class="mother">, Łucja</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/e/a/ee94d6880af26a8dfecfdfb33ae.html">Malharczyk, Carl</a>
+						</td>
+						<td class="ColumnBirth">1795-02-18</td>
+						<td class="ColumnDeath"></td>
+						<td class="ColumnPartner">
+							<a href="ppl/4/2/ee94dad3684239efb54a8d62e24.html">Tomaschno, Johanna</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Paul</span>
+							<span class="mother">Pietzkin, Eva</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/4/0/1052b06a62af55cd408bf4402504.html">Malharczyk, Jadwiga</a>
+						</td>
+						<td class="ColumnBirth">1757-10-13</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Marceli</span>
+							<span class="mother">, Łucja</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/f/6/10528c8093cc219c2837985dd26f.html">Malharczyk, Johann</a>
+						</td>
+						<td class="ColumnBirth">1793-05-03</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Paul</span>
+							<span class="mother">Pietzkin, Eva</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/d/1/10528fbd73a95bb592a386c9c31d.html">Malharczyk, Joseph</a>
+						</td>
+						<td class="ColumnBirth">ok. 1685</td>
+						<td class="ColumnDeath">1780-05-03</td>
+						<td class="ColumnPartner">
+							<a href="ppl/2/3/10528fc1bf715e8ed9c222d26632.html">, Susanna</a>
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/e/d/10528c59969111cbed522e16fade.html">Malharczyk, Josepha</a>
+						</td>
+						<td class="ColumnBirth">1791-02-20</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Paul</span>
+							<span class="mother">Pietzkin, Eva</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/c/6/1052b20c602478fd51c628036d6c.html">Malharczyk, Laurentig</a>
+						</td>
+						<td class="ColumnBirth">1721-08-03</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Joseph</span>
+							<span class="mother">, Susanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/0/6/e5e47fa8130cb044bb97197760.html">Malharczyk, Louise Franzisca</a>
+						</td>
+						<td class="ColumnBirth">1836-10-24</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/d/d/e5e47fa81094f235d0b5c60fcdd.html">Durschlag, August</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Carl</span>
+							<span class="mother">Tomaschno, Johanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/f/4/10528ba85c7134e4f76b86d9fd4f.html">Malharczyk, Marceli</a>
+						</td>
+						<td class="ColumnBirth">1718-01-16</td>
+						<td class="ColumnDeath">przed 1789</td>
+						<td class="ColumnPartner">
+							<a href="ppl/8/c/10528e2fcda26f7f969d9ea237c8.html">Driok, Marina,</a>
+							<a href="ppl/f/a/10528f92fc2a5ac3b36804486af.html">, Łucja</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Joseph</span>
+							<span class="mother">, Susanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/5/9/1052b0c6537474fc489e71499f95.html">Malharczyk, Marianna</a>
+						</td>
+						<td class="ColumnBirth">1749-07-14</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Marceli</span>
+							<span class="mother">, Łucja</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/b/1/1052b1599b812a63fa60e7aa131b.html">Malharczyk, Marianna</a>
+						</td>
+						<td class="ColumnBirth">1810-09-09</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Paul</span>
+							<span class="mother">Proczek, Eleonora</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/3/8/10526408b0537e0bb17c166c7c83.html">Malharczyk, Paul</a>
+						</td>
+						<td class="ColumnBirth">1764-01-25</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/7/a/1052640ccba12767803394bcd3a7.html">Pietzkin, Eva,</a>
+							<a href="ppl/0/b/10528d6afe94e1702bdec3b52b0.html">Proczek, Eleonora</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Marceli</span>
+							<span class="mother">Driok, Marina</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/4/8/1052b1ed290050361654bab04684.html">Malharczyk, Ursula</a>
+						</td>
+						<td class="ColumnBirth">1722-10-19</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Joseph</span>
+							<span class="mother">, Susanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/d/2/1052b1c5582518f8d57fe9b00d2d.html">Malharczyk, Valentin</a>
+						</td>
+						<td class="ColumnBirth">1724-02-09</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Joseph</span>
+							<span class="mother">, Susanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/e/5/10528c2779c24c21f6bc08fe555e.html">Malharczyk, Vincent</a>
+						</td>
+						<td class="ColumnBirth">1789-11-08</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Malharczyk, Paul</span>
+							<span class="mother">Pietzkin, Eva</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/d/2/e5e4936d70255fff87233f49e2d.html">Mamaryna, Eugenia</a>
+						</td>
+						<td class="ColumnBirth">1897-12-21</td>
+						<td class="ColumnDeath">1949-03-17</td>
+						<td class="ColumnPartner">
+							<a href="ppl/5/7/e5e4936d6ee210e2e0a14084975.html">Huńka, Mieczysław</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">[Private], [Private]</span>
+							<span class="mother">[Private], [Private]</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/d/b/f8a375e0f464e6efe9f613fdbd.html">Martyniak, Anna</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Martyniak, Teodor</span>
+							<span class="mother">Bandurowska, Franciszka</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/8/7/e902a4e681135a1315282e1f478.html">Martyniak, Maria</a>
+						</td>
+						<td class="ColumnBirth">1875-11-01</td>
+						<td class="ColumnDeath"></td>
+						<td class="ColumnPartner">
+							<a href="ppl/d/4/e902a4b70c5513b7654b7f3ee4d.html">Huńka, Jan</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="mother">Martyniak, Anna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/d/b/fbeb3a4dc1c2d12db6c3ab700bd.html">Martyniak, Teodor</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/0/4/fbeb3a7288c15b22ab26b956440.html">Bandurowska, Franciszka</a>
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/6/4/fb03ebf392262aba5f01dc9f846.html">Mateika, Rosalia</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/3/9/fb03e53166463c4ff2c16923993.html">Lanczek, Thomas</a>
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/d/3/e5e47fa4781721f0d24e7b4e3d.html">Matuszczyk, Henryk</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/3/3/e5e47fa483526fa157cbfd2f733.html">Moczygemba, Gizela,</a>
+							<a href="ppl/5/c/e5e47fa5d2332aa47f979ef5fc5.html">Brylewska, Jadwiga</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">[Private], [Private]</span>
+							<span class="mother">[Private], [Private]</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/6/a/e5e47fa4a35a365cd317c4a6.html">Matuszczyk, Ryszard</a>
+						</td>
+						<td class="ColumnBirth"><em>1963-12-26</em></td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/a/d/e5e47fa5ce749c72d2583c2e4da.html">[Private], [Private]</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Matuszczyk, Henryk</span>
+							<span class="mother">Moczygemba, Gizela</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/f/8/e5e47fa4959728201ef56b0c18f.html">Matuszczyk, Zenon</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Matuszczyk, Henryk</span>
+							<span class="mother">Brylewska, Jadwiga</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/e/5/e5e47fa4913512103b6affefe5e.html">Michalska, Anna</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/d/3/e5e47fa473c6f71299920e1373d.html">Mirecki, Piotr</a>
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/9/7/e6d57c1f4e75e238ff39ed8679.html">Mielcarek, Jan</a>
+						</td>
+						<td class="ColumnBirth">ok. 1807</td>
+						<td class="ColumnDeath">między 1840 a 1862-02-10</td>
+						<td class="ColumnPartner">
+							<a href="ppl/3/8/e6d57ca37fc2af6a9f97af7cd83.html">Salamon, Antonina</a>
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/f/0/e6d525a4b885352ac89e5991c0f.html">Mielcarek, Marianna</a>
+						</td>
+						<td class="ColumnBirth">1840-01-17</td>
+						<td class="ColumnDeath">1883-02-16</td>
+						<td class="ColumnPartner">
+							<a href="ppl/d/a/e6d5237fde25544ba636c22b9ad.html">Sibiński, Kacper,</a>
+							<a href="ppl/b/4/1022ad6ac5ac39aa784c9254b.html">Gabryś, Łukasz</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Mielcarek, Jan</span>
+							<span class="mother">Salamon, Antonina</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/0/b/e5e47fa4bc6784efd378c138fb0.html">Mirecki, Grzegorz</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/2/a/e5e47fa523c648aca966aed68a2.html">[Private], [Private]</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Mirecki, Piotr</span>
+							<span class="mother">Michalska, Anna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/d/3/e5e47fa473c6f71299920e1373d.html">Mirecki, Piotr</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/e/5/e5e47fa4913512103b6affefe5e.html">Michalska, Anna</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Augustyn Roman</span>
+							<span class="mother">Solorz, Luiza Klara</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/0/a/e9bd13012bc6433b2ca5d19f0a0.html">Mocydlarz, Tekla</a>
+						</td>
+						<td class="ColumnBirth">1888-09-18</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/8/7/e9bd13d443f7d9a1c637e2b5c78.html">[Private], [Private]</a>
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/0/4/e5e47fa7f8d15cd444dd8351240.html">Moczygemba</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Augustyn</span>
+							<span class="mother">Chruszcz, Maria Anna Oma</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/2/2/e5e47fa7fbe545357e976d0df22.html">Moczygemba</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Augustyn</span>
+							<span class="mother">Chruszcz, Maria Anna Oma</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/4/f/e5e47fa7faa15261e189d5bc9f4.html">Moczygemba, Anton lub Alfred lub Alois lub Alfons</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						&nbsp;
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Augustyn</span>
+							<span class="mother">Chruszcz, Maria Anna Oma</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/b/1/e5e47fa5b5656e659cf608e9a1b.html">Moczygemba, Augustyn</a>
+						</td>
+						<td class="ColumnBirth">1863-08-28</td>
+						<td class="ColumnDeath">1903-11-01</td>
+						<td class="ColumnPartner">
+							<a href="ppl/c/4/e5e47fa5bb044fe3e656016a24c.html">Chruszcz, Maria Anna Oma</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Johann</span>
+							<span class="mother">Nagel, Johanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/0/0/e5e47fa43c290670e3dac1db00.html">Moczygemba, Augustyn Roman</a>
+						</td>
+						<td class="ColumnBirth">1898-02-27</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/4/7/e5e47fa44941c5a582e564ab074.html">Solorz, Luiza Klara</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Augustyn</span>
+							<span class="mother">Chruszcz, Maria Anna Oma</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/b/f/104fe093f2e09d64b964b2fb6fb.html">Moczygemba, Erdmann</a>
+						</td>
+						<td class="ColumnBirth">1867-06-12</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/f/e/104fe0b25bcc1a3fb7b7910af2ef.html">Christ, Franziska Elisabeth</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Johann</span>
+							<span class="mother">Nagel, Johanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/4/0/e5e47fa7b182cfa8d773d458704.html">Moczygemba, Franzisca Selma</a>
+						</td>
+						<td class="ColumnBirth">1869-10-04</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/6/9/e5e47fa7b9b664e2319c3793796.html">Musiol, Eduard</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Johann</span>
+							<span class="mother">Nagel, Johanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/3/3/e5e47fa483526fa157cbfd2f733.html">Moczygemba, Gizela</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/d/3/e5e47fa4781721f0d24e7b4e3d.html">Matuszczyk, Henryk</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Augustyn Roman</span>
+							<span class="mother">Solorz, Luiza Klara</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/0/f/e5e47fa7abf382a0b518c185df0.html">Moczygemba, Johann</a>
+						</td>
+						<td class="ColumnBirth">1835-03-26</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/d/0/e5e47fa7b045006b03d524b6c0d.html">Nagel, Johanna</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father">Moczygemba, Joseph</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/2/9/e630b3ea73655cf0d844248ab92.html">Moczygemba, Joseph</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/8/8/105261c22f0d59f3313b9e548488.html">Moczygemba, Marie</a>
+						</td>
+						<td class="ColumnBirth">1875-03-18</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/8/a/105261d7a1b4661431ac0bdc15a8.html">Rymiorz, Rufinus</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Johann</span>
+							<span class="mother">Nagel, Johanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/6/0/e5e47fa7bffbd4fbff38388e06.html">Moczygemba, Philomena Marie</a>
+						</td>
+						<td class="ColumnBirth">1865-07-14</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/9/f/e5e47fa7c808933e9d5a301bf9.html">Piontek, August Johann</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Moczygemba, Johann</span>
+							<span class="mother">Nagel, Johanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/4/2/105ba19abd983678cf6d7dbb2224.html">Müller, George</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/b/c/105a6b43d4211be4b0886660cbcb.html">Müller, Rosalie</a>
+						</td>
+						<td class="ColumnBirth">ok. 1772</td>
+						<td class="ColumnDeath">1842-10-13</td>
+						<td class="ColumnPartner">
+							<a href="ppl/2/2/105a07a7f0df31c46686c74c2e22.html">Bösel, Anton</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father">Müller, George</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/6/9/e5e47fa7b9b664e2319c3793796.html">Musiol, Eduard</a>
+						</td>
+						<td class="ColumnBirth">1861-10-12</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/4/0/e5e47fa7b182cfa8d773d458704.html">Moczygemba, Franzisca Selma</a>
+						</td>
+						<td class="ColumnParents">
+							<span class="father fatherNmother">Musiol, Josef</span>
+							<span class="mother">Bednarek, Johanna</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="ColumnSurname">&nbsp;</td>
+						<td class="ColumnName">
+							<a href="ppl/e/7/e5e47fa7bd749606051ce38eb7e.html">Musiol, Josef</a>
+						</td>
+						<td class="ColumnBirth">&nbsp;</td>
+						<td class="ColumnDeath">&nbsp;</td>
+						<td class="ColumnPartner">
+							<a href="ppl/1/9/e5e47fa7beb6160f6722c060391.html">Bednarek, Johanna</a>
+						</td>
+						<td class="ColumnParents">&nbsp;</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="fullclear"></div>
+		<div id="footer">
+			<div id="user_footer">
+				<div class="grampsstylednote">
+				<br>
+Zobacz <b><a href="https://pewu.github.io/topola-viewer/#/view?url=https%3A%2F%2Fdmirecki.github.io%2Fgenealogy%2Ftree.ged">pełne drzewo</a></b>.
+				</div>
+			</div>
+			<p id="createdate">
+			Wygenerowane przez <a href="http://gramps-project.org/">Gramps</a> 6.0.6<br />Ostatnie zmiany po 2026-12-29 20:57:18<br />Utworzone dla Cała baza danych
+			</p>
+			<p id="copyright">
+			<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License - By attribution, Non-commerical, Share-alike" title="Creative Commons License - By attribution, Non-commerical, Share-alike" src="images/somerights20.gif" /></a>
+			</p>
+		</div>
+	</div>
+</body>
+</html>

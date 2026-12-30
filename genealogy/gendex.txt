@@ -1,0 +1,951 @@
+ppl/9/0/ea045ae9e96293bd6a8865d9d09.html|Ciasnocha|Magdalena /Ciasnocha/|ABT 1784||AFT 27 OCT 1840||
+ppl/4/a/fb00ad4c9e73a67b61f019597a4.html|Fatyga|Jadwiga /Fatyga/|2 OCT 1763|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/2/0/e779f969077413eeee738f38c02.html|Chudzicka|Zyta /Chudzicka/|20 MAY 1911||||
+ppl/5/1/f99a8eebc7348fc8b8294ee3e15.html|Nagel|Anton /Nagel/|||||
+ppl/3/9/e7a5cea99724af91f81b69b9d93.html|Sibiński|Stanisław /Sibiński/|||||
+ppl/9/e/e5e47fa53d62fe16cac6dd4a5e9.html|Wincek|Wilhelm Josef /Wincek/|22 MAR 1871|Nowy Bytom, Ruda Śląska, woj. śląskie, Polska|||
+ppl/2/2/e5e47fa729c44ceda779b361e22.html|[Private]|[Private] /[Private]/|||||
+ppl/0/6/f708c63e34319f56844692e2760.html|Kałuża|Andrzej /Kałuża/|||||
+ppl/0/d/e5e4936d7d315cd77df781037d0.html|[Private]|[Private] /[Private]/|||||
+ppl/3/d/e5e47fa4e7b221403061b9640d3.html|[Private]|[Private] /[Private]/|||||
+ppl/e/9/f7bf130bb1063b7b95b5b457e9e.html|Skowronek|Adalbertus /Skowronek/|||||
+ppl/a/2/fb00afd3ac81e50887ef260612a.html|Fatyga|Salomea /Fatyga/|29 OCT 1766||||
+ppl/b/6/e779f9692e774eb06f238583a6b.html|[Private]|[Private] /[Private]/|||||
+ppl/4/c/e5e4936d2171725250b593926c4.html|[Private]|[Private] /[Private]/|||||
+ppl/1/0/e5e47fa659b30abedc220b1a301.html|[Private]|[Private] /[Private]/|||||
+ppl/2/a/e5e4936d1592fc0dff69b3a9ca2.html|[Private]|[Private] /[Private]/|||||
+ppl/c/5/e6d52d5e37b4100680be888c5c.html|Depka|Agnieszka /Depka/|19 OCT 1834|Sulnówko, Świecie, świecki, woj. kujawsko-pomorskie, Polska|24 APR 1881|Osie, Osie, świecki, woj. kujawsko-pomorskie, Polska|
+ppl/5/6/e5e47fa6e475e049adf4c4e9565.html|[Private]|[Private] /[Private]/|||||
+ppl/2/8/e779f969a07110149b9bff0c182.html|[Private]|[Private] /[Private]/|||||
+ppl/7/4/f94a7c1119371f79708d97d2547.html|[Private]|[Private] /[Private]/|||||
+ppl/3/4/e5e47fa562f6cb46888a4de8843.html|Wincek|Ernestyna Elżbieta /Wincek/|4 NOV 1900|Nowy Bytom, Ruda Śląska, woj. śląskie, Polska|||
+ppl/e/8/e5e47fa64515f014b678051728e.html|[Private]|[Private] /[Private]/|||||
+ppl/8/c/e779f969129289bfff99dffc9c8.html|[Private]|[Private] /[Private]/|||||
+ppl/0/b/10528d6afe94e1702bdec3b52b0.html|Proczek|Eleonora /Proczek/|||||
+ppl/0/2/e5e47fa705e7842f0ec053e1d20.html|[Private]|[Private] /[Private]/|||||
+ppl/7/5/e60533a85e95375455a490ab257.html|[Private]|[Private] /[Private]/|||||
+ppl/2/6/fbe1ffa8d5fc907cd0c8f95662.html|Pawłowicz|Barbara /Pawłowicz/|||BEF JUL 1926||
+ppl/5/c/e5e47fa74e044b18f5e996245c5.html|[Private]|[Private] /[Private]/|||||
+ppl/8/a/e779f96988a6a62adca3eb42ca8.html|[Private]|[Private] /[Private]/|||||
+ppl/5/c/e5e47fa60ce6ddb9672740d0dc5.html|[Private]|[Private] /[Private]/|||||
+ppl/1/a/e5e47fa514242644fda9710aaa1.html|[Private]|[Private] /[Private]/|||||
+ppl/0/0/e5e47fa77d977a23c3484439b00.html|[Private]|[Private] /[Private]/|||||
+ppl/5/9/ee8ddb4672c161592206190db95.html|Cackowska|Marianna /Cackowska/|ABT 1846||BEF 1887||
+ppl/b/8/e779f96963456a888c2df44548b.html|[Private]|[Private] /[Private]/|||||
+ppl/a/7/e779f96984914268bafb609017a.html|Chudzicka|Magda /Chudzicka/|1905||||
+ppl/8/6/e5e4936d6bc391c8c0dd08a4c68.html|[Private]|[Private] /[Private]/|||||
+ppl/7/9/e5e47fa6cd5543dbb565d0c8a97.html|[Private]|[Private] /[Private]/|||||
+ppl/f/8/fb0ce5a863313f5998853d9578f.html|Bujak|Wincenty /Bujak/|||||
+ppl/3/1/e877a3d982e5e570b7937279613.html|Januschok|Susanna /Januschok/|||||
+ppl/b/0/e5e4936cd7c63505411d63b40b.html|[Private]|[Private] /[Private]/|||||
+ppl/e/8/e5e47fa76a337a62fcf614cf28e.html|Strahler|Rozalia /Strahler/|20 SEP 1889||||
+ppl/3/8/e6d57ca37fc2af6a9f97af7cd83.html|Salamon|Antonina /Salamon/|ABT 1812||BET 1862 AND 1882||
+ppl/2/e/102dc31a20af285bae29a0e904e2.html|Cieśla|Michał /Cieśla/|ABT 1778||30 MAY 1846|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/b/e/e5e4936d4e61ad06dae2c5010eb.html|[Private]|[Private] /[Private]/|||||
+ppl/d/c/e5e4936cec6eba69f089e9eacd.html|[Private]|[Private] /[Private]/|||||
+ppl/4/d/e95ccc0556e3a21b89e534fa8d4.html|Suchanek|Katarzyna /Suchanek/|13 NOV 1869|Lipnik, Kije, pińczowski, woj. świętokrzyskie, Polska|4 OCT 1872|Kije, Polska|
+ppl/7/3/102df1fd55d955dc81584311f337.html|Suchanek|Jan /Suchanek/|22 APR 1787|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/5/c/e779f96962a1de6678ea81dbdc5.html|[Private]|[Private] /[Private]/|||||
+ppl/8/8/105261c22f0d59f3313b9e548488.html|Moczygemba|Marie /Moczygemba/|18 MAR 1875|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/b/f/e5e47fa749b2f05e06882f1efb.html|[Private]|[Private] /[Private]/|||||
+ppl/f/9/e779f96929e55e519319355f29f.html|Pawłowicz|Barbara /Pawłowicz/|4 APR 1906||||
+ppl/f/1/fb03ee0ede03e02d0cf21ec671f.html|Kaczmarzikin|Anna /Kaczmarzikin/|||||
+ppl/7/3/e5e47fa809b61963de31382c437.html|[Private]|[Private] /[Private]/|||||
+ppl/e/c/e779f969a7beeb28d5c88710ce.html|[Private]|[Private] /[Private]/|||||
+ppl/3/8/e603fb25d11fef4aea92d68183.html|[Private]|[Private] /[Private]/|||||
+ppl/0/5/e602237a0f316337a9f8eb4250.html|[Private]|[Private] /[Private]/|||||
+ppl/5/f/e9a0726a1de1a28c50171a2f6f5.html|Góra|Agnieszka /Góra/|ABT 1737||15 MAY 1797|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|
+ppl/e/c/e5e47fa81943e1a75a34e9fa3ce.html|Solorz|August /Solorz/|1888||1918||
+ppl/d/b/e5e4936cd9017abbca73170a1bd.html|[Private]|[Private] /[Private]/|||||
+ppl/3/9/e779f9699d0784d049e6c8ccf93.html|[Private]|[Private] /[Private]/|||||
+ppl/0/4/e990586d4f78fc2ad72c840540.html|Madejczyk|Tomasz /Madejczyk/|BET 1816 AND 1822||AFT 5 FEB 1872||
+ppl/3/9/f29de3350236fc474575474fa93.html|[Private]|[Private] /[Private]/|||||
+ppl/a/f/f9d52fe64cc5c44b09eba8ae1fa.html|[Private]|[Private] /[Private]/|||||
+ppl/d/0/fbe53d4443562a6b0e41bc24f0d.html|Sławik|Antoni /Sławik/|29 DEC 1899|Czukiew, rejon samborski, obwód lwowski, Ukraina|||
+ppl/2/3/e779f96963f2a442057f2898332.html|[Private]|[Private] /[Private]/|||||
+ppl/f/9/e5e47fa8504fb140492ac0219f.html|[Private]|[Private] /[Private]/|||||
+ppl/5/c/e5e47fa5d2332aa47f979ef5fc5.html|Brylewska|Jadwiga /Brylewska/|16 JUL 1914|Petersburg, Rosja|||
+ppl/c/5/e5e47fa6b4f11fef697b73dad5c.html|[Private]|[Private] /[Private]/|||||
+ppl/1/d/e72955a8e9f27ec7421ab5e3d1.html|Chruszcz|Joseph /Chruszcz/|ABT 1794|Marklowice, Marklowice, wodzisławski, woj. śląskie, Polska|||
+ppl/6/9/f94a7c111d158b09334d4c0fc96.html|Combes|Maud /Combes/||Queens, New York, United States|3 APR 1932|Hempstead, Rockland, New York, United States|
+ppl/e/e/e5e47fa71445932e51b4a515fee.html|[Private]|[Private] /[Private]/|||||
+ppl/1/6/e5e47fa73fb3c7850db8dc7fe61.html|[Private]|[Private] /[Private]/|||||
+ppl/3/5/f94a7c110a9726eb026f1fa1453.html|Pennett|Donald John /Pennett/|1939||1960||
+ppl/8/7/e902a4e681135a1315282e1f478.html|Martyniak|Maria /Martyniak/|1 NOV 1875|Żurawniki, przemyślański, Królewstwo Galicji i Lodomerii|||
+ppl/c/f/10569f567569bb0afa49ffac4fc.html||Maria //|||||
+ppl/6/6/e779f969316460e70a148dc5466.html|[Private]|[Private] /[Private]/|||||
+ppl/d/a/e5e47fa81ee59e000914e233aad.html|Umlauf|Hans-Joachim /Umlauf/|EST FROM 1910 TO 1911||||
+ppl/3/3/e5e47fa483526fa157cbfd2f733.html|Moczygemba|Gizela /Moczygemba/|||||
+ppl/b/f/e5e47fa78983955ee68398d03fb.html|[Private]|[Private] /[Private]/|||||
+ppl/8/f/e5e47fa7315129edccf68647f8.html|[Private]|[Private] /[Private]/|||||
+ppl/f/9/e5e4936d84b45d1a7fbec1ee49f.html|Wentland|Johann Nepomuk /Wentland/|1 MAY 1855|Radzyny, Polska|||
+ppl/5/1/f902dfc779b23ce2ebe9850bb15.html|[Private]|[Private] /[Private]/|||||
+ppl/0/0/ef62cdf9807f31bc41f32afa00.html|Suchanek|Magdalena /Suchanek/|20 JUL 1806||15 DEC 1829|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/5/4/f708c663655db64efdee5cff45.html|Chmura|Magdalena /Chmura/|||||
+ppl/7/4/e5e47fa4def4217549f68e9047.html|Zamczewski|Waldemar /Zamczewski/|||||
+ppl/e/3/e5e47fa799c6d23baa50f8be53e.html|Gruschka|Andreas /Gruschka/|ABT 1828||||
+ppl/a/a/10108116f6a97c9e4cfdc2f2a8aa.html|Parusel|Paul /Parusel/|ABT 1736|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/4/8/e5e47fa78fc38a58f3d48689384.html|[Private]|[Private] /[Private]/|||||
+ppl/3/8/e8df63e057f30f99aa71cc88c83.html|Banaś|Marcjanna /Banaś/|6 JAN 1865|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/f/8/f708c4eb39176b49861206b548f.html|Wojtarowicz|Marianna /Wojtarowicz/|||||
+ppl/3/3/e5e4936cbbb474b896d37f67d33.html|[Private]|[Private] /[Private]/|||||
+ppl/d/0/f94a7c1005d413c78a562fed60d.html|Frost|William Charles /Frost/|1920|New York, United States|26 SEP 1962||
+ppl/3/d/e5e47fa67f42bedc7e00e329cd3.html|[Private]|[Private] /[Private]/|||||
+ppl/f/8/e5e47fa4959728201ef56b0c18f.html|Matuszczyk|Zenon /Matuszczyk/|||||
+ppl/2/e/e5e47fa85fe2eba70decda1e0e2.html|[Private]|[Private] /[Private]/|||||
+ppl/d/2/e5e47fa48eb7f54c5382715112d.html|[Private]|[Private] /[Private]/|||||
+ppl/9/4/e5e47fa62727fd836b8438f8149.html|[Private]|[Private] /[Private]/|||||
+ppl/9/f/10007ff29f3dec6adfa5fe63af9.html|Kołodziej| /Kołodziej/|||||
+ppl/8/8/100c2bfa23a87f3a1c1435221e88.html|Nagel|Heinrich /Nagel/|||20 FEB 1739|Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska|
+ppl/a/5/e5e47fa667770af93f268a7585a.html|[Private]|[Private] /[Private]/|||||
+ppl/b/1/e5e47fa5b5656e659cf608e9a1b.html|Moczygemba|Augustyn /Moczygemba/|28 AUG 1863|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|1 NOV 1903|Josefsdorf, gemainde Domb (Józefowiec, gmina Dąb), Katowice, woj. śląskie, Polska|
+ppl/7/0/e67ebe1512360f7031c7a16e07.html|Sibiński|Franciszek /Sibiński/|3 MAR 1895||||
+ppl/f/a/ef62b28538626f99696fc56a5af.html|Banaś|Maciej /Banaś/|31 JAN 1798|Hajdaszek, Kije, pińczowski, woj. świętokrzyskie, Polska|BEF 12 JAN 1857||
+ppl/2/8/1055cf9332502b8bf8a9eb83d982.html|Parusel|Georg /Parusel/|14 APR 1787|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/7/a/e5e47fa42dd696ba27a5ec481a7.html|[Private]|[Private] /[Private]/|||||
+ppl/b/a/e5e47fa7cb2203ed4bf671836ab.html|Piontek|Nicolaus /Piontek/|||||
+ppl/e/6/e5e47fa822030f97d9434df156e.html|[Private]|[Private] /[Private]/|||||
+ppl/9/c/e5e4936d63a7c910dc3c7e3b3c9.html|[Private]|[Private] /[Private]/|||||
+ppl/1/d/fbe53f5eafd32f8d1b063ece5d1.html|[Private]|[Private] /[Private]/|||||
+ppl/f/e/e5e47fa82ca55e2a302b9ebdfef.html|Solorz|Elisabeth /Solorz/|1893||1894||
+ppl/b/5/e5e47fa79b04e9b779cfc39105b.html|Krzanowski|Marie /Krzanowski/|31 JUL 1827|Ignatzdorf, Katowice, woj. śląskie, Polska|||
+ppl/2/3/10528fc1bf715e8ed9c222d26632.html||Susanna //|||||
+ppl/6/1/e5e4936c8ff2f3ba1f205a42e16.html|Wentland|Stanisława /Wentland/|6 MAY 1902|Przebędowo, gm. Murowana Goślina, pow. poznański, woj. wielkopolskie, Polska|29 AUG 1984|Kędzierzyn-Koźle, woj. opolskie, Polska|
+ppl/1/6/e9a9f0725d8d1a3758901b7b61.html|Fatyga|Ambroży /Fatyga/|7 DEC 1767|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/b/a/e9ad324a4475a5320c3d45930ab.html|Fatyga|Franciszek /Fatyga/|1 OCT 1773|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/7/0/ea045f225b77cb2b8dfac228e07.html|Raczek|Petronella /Raczek/|25 MAY 1792|Rębów, Kije, pińczowski, woj. świętokrzyskie, Polska|AFT 27 OCT 1840||
+ppl/2/7/f8f05f7236841f165614b23d872.html|[Private]|[Private] /[Private]/|||||
+ppl/c/9/e5e47fa69b51d7b3d9ca83d5c9c.html|[Private]|[Private] /[Private]/|||||
+ppl/6/6/e779f96952c19c5ca3c90455066.html|[Private]|[Private] /[Private]/|||||
+ppl/0/e/ea24743df0b4c228e49b59902e0.html|Stopiński|Andrzej /Stopiński/|||||
+ppl/4/e/e5e4936cfca3d19ce974df7ffe4.html|[Private]|[Private] /[Private]/|||||
+ppl/a/7/e779f9695aa601610234181e87a.html|[Private]|[Private] /[Private]/|||||
+ppl/8/8/e5e47fa84a03fc3a36da446d188.html|[Private]|[Private] /[Private]/|||||
+ppl/9/6/ee94d2cfd722914fece315b9169.html|Durschlag|Aunton /Durschlag/|11 JUN 1798|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/9/9/e779f9693a22189046376df4199.html|[Private]|[Private] /[Private]/|||||
+ppl/d/8/e5e47fa65d72142ae0094c3388d.html|[Private]|[Private] /[Private]/|||||
+ppl/b/f/e7bd4f2173f31dd3c12b75fc9fb.html|Zieliński|Julianna /Zieliński/|1860||||
+ppl/4/8/e9b2079a8a47403f905b90b1384.html|Fatyga|Jakub /Fatyga/|2 JUL 1786|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/a/9/f708c4b31c259b3080ee4ea779a.html|Chudzicki|Józef /Chudzicki/|||||
+ppl/4/7/e779f9699431cf3b7b4f5d18374.html|Chudzicka| /Chudzicka/|||||
+ppl/a/c/e5e47fa77936b7a6bf0debbcaca.html|[Private]|[Private] /[Private]/|||||
+ppl/d/4/f4eac4711a03000eb8e6f41e4d.html||Franciszka //|||ABT 1960||
+ppl/4/9/e5e47fa634436100c0918f7e394.html|[Private]|[Private] /[Private]/|||||
+ppl/6/6/e67eeb931ff4d4d7ac862e63766.html|[Private]|[Private] /[Private]/|||||
+ppl/b/d/f94a7c105ba3a03fab0c49aaadb.html|[Private]|[Private] /[Private]/|||||
+ppl/8/f/e779f96938725ef05b028143cf8.html|[Private]|[Private] /[Private]/|||||
+ppl/9/6/f00d4918c8b2a27cadde98adc69.html|Pipia|Helena /Pipia/|ABT 1804||||
+ppl/4/6/e996990621e64507d4fb34f1c64.html|Trzeciak|Antoni /Trzeciak/|||||
+ppl/8/1/f99a8eaadf2b64c4c345a30718.html|Nagel|Erdmann /Nagel/|||||
+ppl/b/5/e779f9695b54698d2728ce33c5b.html|[Private]|[Private] /[Private]/|||||
+ppl/4/d/e5e4936c9bd41d70021610db0d4.html|Sibiński|Stanisław /Sibiński/|27 JAN 1906|Salamony, Czajków, ostrzeszowski, woj. wielkopolskie, Polska|||
+ppl/6/2/e6021a09f713509c50640a25e26.html|[Private]|[Private] /[Private]/|||||
+ppl/f/f/e779f9690005302cb89af2886ff.html|[Private]|[Private] /[Private]/|||||
+ppl/a/2/e779f9695d221fab95ee7664a2a.html|[Private]|[Private] /[Private]/|||||
+ppl/8/5/ee94a1f65a02371d620ebaf6358.html|Suchanek|Franciszek /Suchanek/|1 APR 1901|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|19 SEP 1909|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/a/5/f3b8fdd483e1d4c2ed9b6e05e5a.html|Sibińska|Marianna /Sibińska/|ABT 1704||AFT 1791||
+ppl/1/1/f7bf1d488875dd41ebe69d73411.html|Wachowiak|Matheus /Wachowiak/|||||
+ppl/1/e/e8bf0bf6e0a5a0c09a6a69ce7e1.html|Skorupa|Antonina /Skorupa/|ABT 1803||||
+ppl/4/2/e779f9694617a04fec528bcc024.html|[Private]|[Private] /[Private]/|||||
+ppl/6/0/e779f96984210665ccde0d97806.html|[Private]|[Private] /[Private]/|||||
+ppl/7/7/f013872a89fe985fac88ee2c77.html|Grzesiek|Gertruda /Grzesiek/|ABT 1777||||
+ppl/e/7/e779f9694687884feafc928e97e.html|[Private]|[Private] /[Private]/|||||
+ppl/a/e/fbe54011844419902b8641e8eea.html|[Private]|[Private] /[Private]/|||||
+ppl/a/6/e5e47fa85ae55affb7fb01f196a.html|Pietsch|Wolfgang /Pietsch/|||||
+ppl/8/f/e5e4936d7b55dfe3f35343e0df8.html|Sibiński|Idzi /Sibiński/|2 SEP 1897||||
+ppl/b/6/e779f96953477eb0d88602fd56b.html|[Private]|[Private] /[Private]/|||||
+ppl/3/d/e779f96987a7565c28791f115d3.html|[Private]|[Private] /[Private]/|||||
+ppl/2/4/105262af45db22c9f691d7432142.html|Rymiorz|Hubert /Rymiorz/|30 AUG 1906|Dąbrówka Mała, Katowice, woj. śląskie, Polska|||
+ppl/4/f/eea39df21aa407921b75faa4af4.html||Marianna //|||||
+ppl/e/5/f902de71f8116084da8e0f6cd5e.html|[Private]|[Private] /[Private]/|||||
+ppl/1/9/e5e47fa82f219f72965365ce91.html|Solorz|Albert /Solorz/|1895||1896||
+ppl/6/7/e779f9693282c1b1f28ead27576.html|[Private]|[Private] /[Private]/|||||
+ppl/f/e/104fe0b25bcc1a3fb7b7910af2ef.html|Christ|Franziska Elisabeth /Christ/|12 NOV 1875|Laurahütte, Siemianowice Śląskie, woj. śląskie, Polska|27 MAR 1956|Piotrowice, Katowice, woj. śląskie, Polska|
+ppl/f/3/f94a7c0feeb249500b6e44cc03f.html|Wentland|Agnieszka /Wentland/|1883|Poland||Brooklyn, New York City, New York, United States|
+ppl/0/8/e5e47fa59945621bce301066880.html|Brysch|Brygida /Brysch/|||||
+ppl/3/8/10526408b0537e0bb17c166c7c83.html|Malharczyk|Paul /Malharczyk/|25 JAN 1764|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/d/c/e5e47fa7d0c67ebd4460ee446cd.html|Schulz|Emilie /Schulz/|1 OCT 1836|Strzelce Opolskie, woj. opolskie, Polska|||
+ppl/e/1/e5e47fa7a3273cc3350848d651e.html|Szyga|Franz /Szyga/|4 OCT 1823|Sausenberg Kreis Rosenberg (Szumirad, powiat Olesno, opolskie)), Polska|25 FEB 1896|Josefsdorf, gemainde Domb (Józefowiec, gmina Dąb), Katowice, woj. śląskie, Polska|
+ppl/f/5/e601ede7d924832b645b3f7915f.html|Durschlag|Nepomucene /Durschlag/|||||
+ppl/a/1/e5e47fa46747f9160a2f322d31a.html|[Private]|[Private] /[Private]/|||||
+ppl/4/7/e5e47fa44941c5a582e564ab074.html|Solorz|Luiza Klara /Solorz/|7 MAR 1905|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/6/c/e5e4936ceb26126a2887a7878c6.html|[Private]|[Private] /[Private]/|||||
+ppl/3/3/e5e47fa7ec4d43fe2fee14a633.html|Solorz|Elfriede /Solorz/|1898||||
+ppl/f/b/f6e5c4a761f5e082548d4a1f8bf.html|Thomaschny|Anna /Thomaschny/|19 JUL 1807||3 SEP 1926||
+ppl/e/d/ef762f753f044e7cdc9362851de.html|Stępień|Jadwiga /Stępień/|ABT 1762||AFT 1790||
+ppl/3/6/f94a7c10e33429b144a1084c963.html|Bauman|John Donald /Bauman/|||16 JAN 2012||
+ppl/6/5/e8be4f431476fec82430185b956.html|Dziadek|Zofia /Dziadek/|ABT 1814|Czajków, Polska|||
+ppl/8/7/e5e4936d4be4ae4d15847278878.html|Sibińska|Marianna /Sibińska/|||||
+ppl/2/0/e779f9698c21642d6e2f737a602.html|[Private]|[Private] /[Private]/|||||
+ppl/8/8/e5e4936d85521599040cc0dc88.html|Sklepik|Victoria /Sklepik/|29 NOV 1857|Imbierowo, Zielątkowo, Polska|||
+ppl/6/9/f94a7c106d35ffa750016ffac96.html|Frost|John Joseph /Frost/|1909|New York, United States|||
+ppl/e/9/f9e7d522dc26cb3b4a5bddd009e.html|[Private]|[Private] /[Private]/|||||
+ppl/0/5/e779f969a287293ff487b32d150.html|[Private]|[Private] /[Private]/|||||
+ppl/e/e/e779f9695a0f1f9046e42362ee.html|[Private]|[Private] /[Private]/|||||
+ppl/3/9/fb03e53166463c4ff2c16923993.html|Lanczek|Thomas /Lanczek/|14 OCT 1752|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/8/3/e779f96930f2bf19ce452831238.html|[Private]|[Private] /[Private]/|||||
+ppl/8/3/e5e47fa589a4d4558c074b2a738.html|Wincek|Helena /Wincek/|5 JAN 1907||||
+ppl/4/9/e5e47fa7cee23ad4cd9c245e894.html|Chruszcz|Bernhard /Chruszcz/|11 JUN 1833|Smolna, Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/1/c/e779f969456558e3fa4189975c1.html|[Private]|[Private] /[Private]/|||||
+ppl/e/a/e5e47fa76d56366b81afd4e6cae.html|Wincek|Łucja /Wincek/|4 DEC 1915|Nowa Wieś, Polska|||
+ppl/2/1/fbe53de489de207f94d68b6312.html|Sławik|Walenty /Sławik/|3 FEB 1903|Czukiew, rejon samborski, obwód lwowski, Ukraina|||
+ppl/e/0/e5e47fa78de3f55e5fdb94b360e.html|Bienia|Piotr /Bienia/|||||
+ppl/c/9/e5e47fa839c50894a40f3ba149c.html|[Private]|[Private] /[Private]/|||||
+ppl/4/b/e5e47fa6ab9d335f4808763db4.html|Schaeffer|Ewa /Schaeffer/|||||
+ppl/b/4/10528bb5ff5f1df19508b054774b.html|Pietzkin|Mikołaj /Pietzkin/|||||
+ppl/4/2/105ba19abd983678cf6d7dbb2224.html|Müller|George /Müller/|||||
+ppl/5/a/f7bf1cfbb4f43e06e0ee1360ba5.html|Wachowiak|Magdalena /Wachowiak/|||||
+ppl/a/d/e5e47fa5ce749c72d2583c2e4da.html|[Private]|[Private] /[Private]/|||||
+ppl/c/0/e603faf36326650b9640144bc0c.html|[Private]|[Private] /[Private]/|||||
+ppl/b/4/1022ad6ac5ac39aa784c9254b.html|Gabryś|Łukasz /Gabryś/|ABT 1822|Czajków, Polska|AFT 1883||
+ppl/a/9/e5e47fa4d12168c95673b4be19a.html|[Private]|[Private] /[Private]/|||||
+ppl/c/0/e5e4936d1b37cf0a742fa6c1f0c.html|[Private]|[Private] /[Private]/|||||
+ppl/c/c/e5e4936d1274d20e897baab18cc.html|[Private]|[Private] /[Private]/|||||
+ppl/f/a/10528f92fc2a5ac3b36804486af.html||Łucja //|ABT 1717||1 APR 1762|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|
+ppl/f/6/f94a7c10c3855e8bb63684c7c6f.html|[Private]|[Private] /[Private]/|||||
+ppl/7/e/e5e47fa75451a70fbc51ab977e7.html|[Private]|[Private] /[Private]/|||||
+ppl/1/c/e96fa917a2b711b03a3475145c1.html|Woźniak|Katarzyna /Woźniak/|||AFT 18 FEB 1828||
+ppl/0/3/e5e4936c83862ad76de5eeaf330.html|Włodarczak|Ignacy /Włodarczak/|||||
+ppl/d/b/e5e47fa585e22780a8465d297bd.html|[Private]|[Private] /[Private]/|||||
+ppl/5/3/e779f9691a83fea645fc6429835.html|[Private]|[Private] /[Private]/|||||
+ppl/8/b/e779f9699e8190e7171570975b8.html|Kopeć|Wawrzyniec /Kopeć/|||BEF 1939||
+ppl/7/7/1033c29586a210a4ae3819548877.html|Suchanek|Elżbieta /Suchanek/|ABT 1782||27 DEC 1840|Imielno, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/2/f/e779f9699fd2c1a56ffa534dff2.html|[Private]|[Private] /[Private]/|||||
+ppl/1/6/ee8ddafdd33a83f04554235261.html|Dudała|Kazimierz /Dudała/|ABT 1843||BEF 1887||
+ppl/8/3/e779f9699a0317b8554df2ffb38.html|[Private]|[Private] /[Private]/|||||
+ppl/5/6/e5e4936d27149b4a67848b45565.html|[Private]|[Private] /[Private]/|||||
+ppl/d/2/e9bd67357ce10faf1754635112d.html|Podsiadło|Ludwika /Podsiadło/|21 JUL 1889|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/1/e/f99a8e646a0570352d38dc1dae1.html|Nagel|Auguste /Nagel/|||||
+ppl/2/2/e5e4936ce3a57c12a0f09c38a22.html|[Private]|[Private] /[Private]/|||||
+ppl/f/b/e5e47fa631248a4db5e2acaf5bf.html|[Private]|[Private] /[Private]/|||||
+ppl/9/4/e5e47fa87662eb1822fff0ed349.html|[Private]|[Private] /[Private]/|||||
+ppl/4/6/e5e47fa696f9b5b05429341764.html|[Private]|[Private] /[Private]/|||||
+ppl/d/4/e5e4936c8067fada6ed7d6bb14d.html|Huńka|Jadwiga Maria /Huńka/|||||
+ppl/c/a/e5e47fa7e9c4b8a678bb40e82ac.html|Solorz|Paul /Solorz/|1902||||
+ppl/5/e/e5e47fa71084848a8cd4f7382e5.html|[Private]|[Private] /[Private]/|||||
+ppl/6/0/e5e4936ceee2f3ae6778bbd7d06.html|[Private]|[Private] /[Private]/|||||
+ppl/3/1/e779f96990d1c17cb3a2721c13.html|Chudzicka|Katarzyna /Chudzicka/|||||
+ppl/9/d/e9c0966ab5f35d7054d5f55acd9.html|Podsiadło|Józefa /Podsiadło/|17 MAR 1886|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|17 NOV 1918|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/2/2/105a07a7f0df31c46686c74c2e22.html|Bösel|Anton /Bösel/|ABT 1760||||
+ppl/6/7/e5e47fa6a6967edc14c992d4676.html|[Private]|[Private] /[Private]/|||||
+ppl/e/2/e6ec5a13dcd36b44ac32a4eec2e.html|Sibińska|Helena /Sibińska/|ABT 1766||BET 1824 AND 1842||
+ppl/7/0/e5e47fa83c412469f3eabc1607.html|[Private]|[Private] /[Private]/|||||
+ppl/5/4/e5e47fa698d33e74840acff4b45.html|[Private]|[Private] /[Private]/|||||
+ppl/d/1/e5e47fa665911b90a3cc714651d.html|[Private]|[Private] /[Private]/|||||
+ppl/8/5/e5e4936d07d22446666fd119c58.html|[Private]|[Private] /[Private]/|||||
+ppl/c/2/e779f9698de30127f639451f2c.html|[Private]|[Private] /[Private]/|||||
+ppl/9/4/e5e47fa4dd1487742d0bc5dbf49.html|[Private]|[Private] /[Private]/|||||
+ppl/a/6/ecb84397f30e10363a13d0f76a.html|Depka|Mateusz /Depka/|ABT 1806||22 NOV 1863|Lubocheń, Polska|
+ppl/f/4/e5e47fa5a5376e0a9d52ae68b4f.html|Halama|Albina Florentyna /Halama/|30 MAR 1873|Lipiny, Świętochłowice, Polska|||
+ppl/b/a/e5e47fa86d93839196177b34bab.html|Solorz|Ryszard /Solorz/|||||
+ppl/0/0/e5e47fa43c290670e3dac1db00.html|Moczygemba|Augustyn Roman /Moczygemba/|27 FEB 1898|Josefsdorf, gemainde Domb (Józefowiec, gmina Dąb), Katowice, woj. śląskie, Polska|||
+ppl/7/a/1052640ccba12767803394bcd3a7.html|Pietzkin|Eva /Pietzkin/|ABT 1762|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/3/1/f94a7c10f3416bf466a3132e413.html|Frost|Anna G /Frost/|1904|New York|||
+ppl/0/f/f025435e9df506c126d48aadbf0.html||Franciszka //|||BEF NOV 1830||
+ppl/4/7/fb07146877c78b397b228c56b74.html|Bajer|Marianna /Bajer/|ABT 1738|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/7/d/e5e47fa6fbb6a3bcf6083e359d7.html|[Private]|[Private] /[Private]/|||||
+ppl/c/7/f00d4ed60f3314ee2cd31b2c67c.html|Janik|Zofia /Janik/|||BEF 1809||
+ppl/3/b/e779f96977c200582cf72459fb3.html|[Private]|[Private] /[Private]/|||||
+ppl/7/1/f8a377aa55f430bf45c4f083a17.html|Hawrylak|Anna /Hawrylak/|||||
+ppl/d/5/e5e47fa4ed522c1354acabda75d.html|Bek|Katarzyna /Bek/|24 NOV 1912||||
+ppl/0/a/e9bd13012bc6433b2ca5d19f0a0.html|Mocydlarz|Tekla /Mocydlarz/|18 SEP 1888||||
+ppl/c/d/f01a12342916e5cc6d140bb3bdc.html|Jakubczyk|Antoni /Jakubczyk/|ABT 1787|Borszowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/a/3/e5e4936d0f5f46d1950c93a63a.html|Sibiński|Tadeusz /Sibiński/|||||
+ppl/0/0/e5e47fa75bd126247a0032c9f00.html|[Private]|[Private] /[Private]/|||||
+ppl/9/1/e5e47fa8018611046151aa16219.html|[Private]|[Private] /[Private]/|||||
+ppl/d/a/e6d5237fde25544ba636c22b9ad.html|Sibiński|Kacper /Sibiński/|30 DEC 1832|Dom nr 36, Salamony, Czajków, ostrzeszowski, woj. wielkopolskie, Polska|13 DEC 1878|Salamony, Czajków, ostrzeszowski, woj. wielkopolskie, Polska|
+ppl/a/5/e603c8ec3ab5dd31756cd1ca05a.html|[Private]|[Private] /[Private]/|||||
+ppl/e/a/ee94d6880af26a8dfecfdfb33ae.html|Malharczyk|Carl /Malharczyk/|18 FEB 1795|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/7/f/e5e47fa71a216bc43d7159329f7.html|[Private]|[Private] /[Private]/|||||
+ppl/9/2/e78d4aa99c76eae4fb407b4ee29.html|Rothkegel|Joseph Wilhelm /Rothkegel/|||||
+ppl/7/a/e9969856d8b2083fdef93dae7a7.html|Kostoń|Agnieszka /Kostoń/|19 JAN 1785|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/2/5/e779f96911a79443ea35f335852.html|[Private]|[Private] /[Private]/|||||
+ppl/9/e/e7bd4e7bbde5a95251c46bc37e9.html|Zieliński|Marianna /Zieliński/|1858||||
+ppl/a/3/1018db6de5cd7d37207f9fc9bb3a.html|Wygash|Eva /Wygash/|||||
+ppl/b/6/f94a7c0fdfe7ce45d530f16376b.html|Wentland|Antonia /Wentland/|1881|Germany|1956|New York, United States|
+ppl/8/9/e779f96926617f3307c67466598.html|[Private]|[Private] /[Private]/|||||
+ppl/b/c/f94a7c10d0a37feed703ccea1cb.html|Bauman|Elizabeth /Bauman/|22 JUN 1937|U.S.A.|29 JUN 1937|New York City, Queens, New York, United States|
+ppl/d/6/e5e47fa65ff4b8c382cc5005d6d.html|[Private]|[Private] /[Private]/|||||
+ppl/d/2/e5e47fa6b3b60a3bd218569dc2d.html|[Private]|[Private] /[Private]/|||||
+ppl/7/6/f94a7c10aea7629003a2b696c67.html|[Private]|[Private] /[Private]/|||||
+ppl/9/4/e779f9692f633cf49d49dfd8c49.html|Rozmarynowski|Antoni /Rozmarynowski/|7 JUN 1930||||
+ppl/f/5/e779f96933739efedc750260d5f.html|[Private]|[Private] /[Private]/|||||
+ppl/6/a/e5e47fa4a35a365cd317c4a6.html|Matuszczyk|Ryszard /Matuszczyk/|||||
+ppl/e/e/e5e47fa402b37ebbb6839ea3bee.html|[Private]|[Private] /[Private]/|||||
+ppl/a/0/f3c2ac407847785c37434f1140a.html|Sibińska|Marianna /Sibińska/|ABT 1802||AFT 1849||
+ppl/d/0/e5e47fa50fc4d1d3e556f27b80d.html|[Private]|[Private] /[Private]/|||||
+ppl/6/4/fb03ebf392262aba5f01dc9f846.html|Mateika|Rosalia /Mateika/|||||
+ppl/4/9/e5e4936d2a32faa95052e0b0894.html|[Private]|[Private] /[Private]/|||||
+ppl/7/5/e5e47fa7a00312da21db8b19057.html|Szyga|Albine Anna /Szyga/|23 MAR 1863|Kuźnia, Kreis Rosenberg O.S. (pow. Olesno), Polska|||
+ppl/b/2/f927646dc0a6ac34d75a527612b.html|Sibińska|Tekla /Sibińska/|22 SEP 1783||||
+ppl/a/7/e5e47fa49ef58ff54282ec4657a.html|[Private]|[Private] /[Private]/|||||
+ppl/e/7/e5e47fa7bd749606051ce38eb7e.html|Musiol|Josef /Musiol/|||||
+ppl/d/d/e5e47fa81094f235d0b5c60fcdd.html|Durschlag|August /Durschlag/|25 AUG 1832|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/9/c/e779f969a7337a735f01ba7c2c9.html|[Private]|[Private] /[Private]/|||||
+ppl/0/5/e5e47fa56e2529e4875a96e8a50.html|[Private]|[Private] /[Private]/|||||
+ppl/a/f/e779f96982b44a05aa46ff657fa.html|[Private]|[Private] /[Private]/|||||
+ppl/d/3/e5e47fa473c6f71299920e1373d.html|Mirecki|Piotr /Mirecki/|||||
+ppl/3/a/f902dd98d39111c524c2fd163a3.html|[Private]|[Private] /[Private]/|||||
+ppl/f/3/f94a7c106584763dc955ea8fe3f.html|Wandland|Richard /Wandland/|1935|New York City, ,|7 JUL 2012|Vineland, ,|
+ppl/a/7/e8b2197a05d5030c29d31bdcf7a.html|Wentland|Franz /Wentland/|25 FEB 1879|Popówko, Polska|||
+ppl/1/2/e5e47fa58e037f11f5754dbda21.html|Bara|Leon /Bara/|ABT 1902|Nowy Bytom, Ruda Śląska, woj. śląskie, Polska|22 DEC 1995|Ruda Śląska, woj. śląskie, Polska|
+ppl/1/5/e5e47fa60e21e9a0f29ea3ab651.html|[Private]|[Private] /[Private]/|||||
+ppl/3/0/e67eb0f1a62393a171a5da3a403.html|[Private]|[Private] /[Private]/|||||
+ppl/5/6/e996b3066b779fa88666849b865.html|Fatyga|Jadwiga /Fatyga/|8 OCT 1819|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/8/1/f4f44f4d3ea5905909fdd106518.html|Suchanek|Feliks /Suchanek/|ABT 1788||||
+ppl/5/c/e5e47fa4d3a66abf407c107b2c5.html|[Private]|[Private] /[Private]/|||||
+ppl/d/3/e5e47fa684e236766d85422f73d.html|[Private]|[Private] /[Private]/|||||
+ppl/2/6/eaded4f6d96333ac20dc68aba62.html|[Private]|[Private] /[Private]/|||||
+ppl/e/2/ef62b84fcef267b6119d78f9c2e.html|Gidek|Katarzyna /Gidek/|||AFT 12 JAN 1857||
+ppl/0/1/f02542ee02c3ee1374254c88d10.html||Jadwiga //|ABT 1757||AFT 1790||
+ppl/8/6/105a6b3b2c271a341b9639360968.html|Wainau|Elisabeth /Wainau/|||||
+ppl/4/6/1052623a19e76f44003b0190a64.html|Rymiorz|Karl /Rymiorz/|||||
+ppl/1/9/e779f96905629e97601a71b0891.html|Kulik|Stanisław /Kulik/|||||
+ppl/2/f/e78d4bbb9af5706e5e394583cf2.html|Schulz|Rosalie /Schulz/|ABT 1 FEB 1835||||
+ppl/f/8/e779f9693c15157d9af51672f8f.html|[Private]|[Private] /[Private]/|||||
+ppl/8/1/f94a7c0ff5c6a146feb1dbbe918.html|Wentland|Martin /Wentland/|5 SEP 1890|Wojnowo, gm. Murowana Goślina, pow. poznański, woj. wielkopolskie, Polska||Vineland, Cumberland, New Jersey, United States|
+ppl/d/b/f8a375e0f464e6efe9f613fdbd.html|Martyniak|Anna /Martyniak/|||||
+ppl/7/8/e7a5d8de4ab7d92314fa7048887.html|[Private]|[Private] /[Private]/|||||
+ppl/a/3/f013803e1614e69dc967ccb633a.html|Wyrębski|Józef /Wyrębski/|ABT 1779||||
+ppl/6/a/e6022acbe8e774007c7a44468a6.html|Durschlag|Elżbieta /Durschlag/|||||
+ppl/3/c/1010811dd82844b738f3301d05c3.html|Kulos|Anna /Kulos/|ABT 1740|Ortowice, gm. Bierawa, woj. opolskie, Polska|16 JUN 1782|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|
+ppl/4/8/e6dbec4bfa931ba79ca78308284.html|Sibińska|Antonina /Sibińska/|1787|Salamony, Czajków, ostrzeszowski, woj. wielkopolskie, Polska|26 FEB 1834|Salamony, Czajków, ostrzeszowski, woj. wielkopolskie, Polska|
+ppl/3/2/ea363ec108027dc994aa45af23.html|[Private]|[Private] /[Private]/|||||
+ppl/e/a/ef6fc089fcf933175c578974ae.html|Cieśla|Elżbieta /Cieśla/|16 NOV 1791|Wólka, Jędrzejów, jędrzejowski, woj. świętokrzyskie, Polska|18 MAY 1845|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/f/3/e779f9695c5458f0335af07713f.html|[Private]|[Private] /[Private]/|||||
+ppl/b/9/e5e4936cf20304171218b85849b.html|[Private]|[Private] /[Private]/|||||
+ppl/c/5/e779f96966711ec2bbdfa30895c.html|[Private]|[Private] /[Private]/|||||
+ppl/b/e/f94a7c1092322072d2deb3d44eb.html|Frost|Joseph /Frost/||New York, United States||Otsego, New York, United States|
+ppl/4/9/e5e47fa5dff5046d0a20c552d94.html|[Private]|[Private] /[Private]/|||||
+ppl/b/c/e779f96972a4c2a3dfeb87025cb.html|[Private]|[Private] /[Private]/|||||
+ppl/b/0/e779f96918d116a5bc74ee3dd0b.html|[Private]|[Private] /[Private]/|||||
+ppl/e/e/e5e47fa70cc2cebf6ff870824ee.html|[Private]|[Private] /[Private]/|||||
+ppl/f/0/e6d525a4b885352ac89e5991c0f.html|Mielcarek|Marianna /Mielcarek/|17 JAN 1840|Salamony, Czajków, ostrzeszowski, woj. wielkopolskie, Polska|16 FEB 1883|Czajków, Polska|
+ppl/f/2/e779f9694323be0f87ed627a52f.html|[Private]|[Private] /[Private]/|||||
+ppl/b/f/e5e47fa848c76a3a2fa0979dcfb.html|[Private]|[Private] /[Private]/|||||
+ppl/a/6/e5e47fa61145b31a8ffa9330c6a.html|[Private]|[Private] /[Private]/|||||
+ppl/9/0/e779f9692aa69ba30d5f1cd5e09.html|[Private]|[Private] /[Private]/|||||
+ppl/c/8/fb03e84a5e025423d8f3756308c.html|Tlatlik|Rosalia /Tlatlik/|31 MAR 1756|Rybnik, rybnicki, woj. śląskie, Polska|12 NOV 1811|Rybnik, rybnicki, woj. śląskie, Polska|
+ppl/e/c/e83655a85dd2046f3ae833b48ce.html|Przikling|Florentine /Przikling/|||||
+ppl/f/7/e5e47fa80af46a3ec772bc5b27f.html|[Private]|[Private] /[Private]/|||||
+ppl/d/7/e5e47fa81b22e002a8c82bf497d.html|Solorz|Lucie /Solorz/|1889||1912||
+ppl/8/a/e779f96982265e14c0edbf78fa8.html|[Private]|[Private] /[Private]/|||||
+ppl/4/0/f3c2f298e9153a850a993006b04.html|Pipia|Wojciech /Pipia/|ABT 1781|Pustkowie Pipie, Polska|23 JUN 1841|Pustkowie Pipie, Polska|
+ppl/0/d/e779f9697b2468ce2d8b2fcbed0.html|[Private]|[Private] /[Private]/|||||
+ppl/0/7/e603c01226c4ee69b8c898bb570.html|Suchanek|Wincenty /Suchanek/|1873|Kije, Polska|AFT 17 SEP 1873||
+ppl/5/6/f94a7c110d454c1c5a8db36c965.html|Silletti|Luke /Silletti/|1911|New York City|11 MAY 1990|Nassau, New York|
+ppl/3/3/1052b08949511b8bf6389a2ad33.html|Malharczyk|Anna /Malharczyk/|9 JUN 1754|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/e/0/e779f96954269ab2afa2f44530e.html|[Private]|[Private] /[Private]/|||||
+ppl/e/c/e5e4936d7f128d396c655d565ce.html|[Private]|[Private] /[Private]/|||||
+ppl/b/6/e779f96950615800604829be06b.html|Chudzicki|Andrzej /Chudzicki/|||||
+ppl/9/b/e601ea107a35949177c86f00db9.html|| //|||||
+ppl/c/4/e8adff1787972e2f1bcf1b1fc4c.html|Krzanowski|Franz /Krzanowski/|30 SEP 1832|Ignatzdorf, Katowice, woj. śląskie, Polska|||
+ppl/e/b/f94a7c104d46dd3fc267f2185be.html|Frost|Peter /Frost/||Umółtowo, Poznań, Wielkopolskie, Poland||New York, United States|
+ppl/7/7/ee8ae9e59e3689a7d4c015eb77.html|Podsiadło|Kazimierz /Podsiadło/|19 FEB 1871|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/4/0/e5e47fa8036bf1720486594604.html|Magiera| /Magiera/|||||
+ppl/f/d/e5e47fa6cb7541c9a324a77cbdf.html|[Private]|[Private] /[Private]/|||||
+ppl/6/5/e779f9698707f211553f8ab1e56.html|[Private]|[Private] /[Private]/|||||
+ppl/8/6/e6dbea35ce46dfe71e9aa228568.html|Gaszta|Marianna /Gaszta/|||||
+ppl/e/5/10528c2779c24c21f6bc08fe555e.html|Malharczyk|Vincent /Malharczyk/|8 NOV 1789|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/9/5/f94a7c1107950de416a053b5259.html|[Private]|[Private] /[Private]/|||||
+ppl/c/2/f9e7d565b8f9fea987eaea172c.html|[Private]|[Private] /[Private]/|||||
+ppl/5/4/ef62b3995bd68e30674cab90745.html|Karasek|Katarzyna /Karasek/|16 NOV 1801|Jakubów, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|AFT 12 JAN 1857||
+ppl/5/5/e5e4936c77a1749c28da6ee3c55.html|Włodarczak|Ireneusz /Włodarczak/|||||
+ppl/2/4/105ba1a91ba065f6a4b92e3ee842.html|Bösel|Franz /Bösel/|||||
+ppl/4/5/e5e47fa857230c4349daf7ad954.html|[Private]|[Private] /[Private]/|||||
+ppl/e/f/e5e47fa86931e2b6d8aef821dfe.html|Solorz|Albert /Solorz/|||||
+ppl/6/9/e5e47fa6218512b46ea37177496.html|[Private]|[Private] /[Private]/|||||
+ppl/a/d/e5e47fa74416504d1a4e956c1da.html|[Private]|[Private] /[Private]/|||||
+ppl/a/1/f3d1fadf5b642462fabb302941a.html|Sibiński|Maciej /Sibiński/|ABT 1750||||
+ppl/b/b/e5e47fa690c730830542430d3bb.html|[Private]|[Private] /[Private]/|||||
+ppl/5/f/e5e47fa80eb1ceefae7c82bcff5.html|[Private]|[Private] /[Private]/|||||
+ppl/8/f/e5e47fa86f710680279b22d82f8.html|Solorz|Emil Julius /Solorz/|1901||1901||
+ppl/1/d/e96f4821ba5156e050340d8f9d1.html|Podsiadło|Anna /Podsiadło/|27 JUN 1868|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/7/0/f902df074c44101657167595807.html|Wac|Michał /Wac/|||||
+ppl/0/a/e67eeb523b25857742fd71f4da0.html|[Private]|[Private] /[Private]/|||||
+ppl/c/4/e873ccdc13472326555f7e54c.html|Pirożek|Franz /Pirożek/|||||
+ppl/7/4/e5e4936cd2c425f385059575a47.html|[Private]|[Private] /[Private]/|||||
+ppl/c/9/f94a7c107bd149a4f3b6b89e9c.html|Frost|Wladyslaw /Frost/|1900||1913||
+ppl/e/d/10528c59969111cbed522e16fade.html|Malharczyk|Josepha /Malharczyk/|20 FEB 1791|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/1/c/e5e47fa771b495dfc8e120a64c1.html|Bienia|Roman /Bienia/|12 FEB 1910||||
+ppl/1/7/e67eebbb610384a14164be5e671.html|[Private]|[Private] /[Private]/|||||
+ppl/c/b/f902ddc614942fc950364dc36bc.html|[Private]|[Private] /[Private]/|||||
+ppl/c/5/e601f30950034355c32fd5c465c.html|Durschlag|Emil-Nikolaus /Durschlag/|||||
+ppl/3/0/ea0f75736a26ec04d2245ab3603.html|Zdeb|Agnieszka /Zdeb/|||||
+ppl/d/6/ef62cfaa18818831ee60954156d.html|Karasek|Marcin /Karasek/|ABT 1750||2 NOV 1812|Jakubów, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/0/0/e5e47fa85d6271dc65dcaa45200.html|Schmidt|Edeltraud /Schmidt/|||||
+ppl/c/2/e5e47fa78151c50de891f25da2c.html|[Private]|[Private] /[Private]/|||||
+ppl/0/5/e5e47fa53865f04383cd306f850.html|[Private]|[Private] /[Private]/|||||
+ppl/a/1/e5e4936cdfe63bff54601549b1a.html|[Private]|[Private] /[Private]/|||||
+ppl/9/e/e941f9e0b552e637e628e462ee9.html|Suchanek|Mikołaj /Suchanek/|11 NOV 1820|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|16 SEP 1873|Borczyn, Kije, pińczowski, woj. świętokrzyskie, Polska|
+ppl/3/8/f4eabf388157f8dcca988a4083.html|Grabda|Eugeniusz /Grabda/|||2 JUL 1993||
+ppl/b/2/e5e4936cfb66de768c00803aa2b.html|[Private]|[Private] /[Private]/|||||
+ppl/c/3/f94a7c10a03f21935d053caf3c.html|Adamczyk|Veronica /Adamczyk/|1896|Poland|FEB 1988|Cumberland, New Jersey|
+ppl/e/a/e5e4936cfa2626461db9b4698ae.html|[Private]|[Private] /[Private]/|||||
+ppl/7/c/e7a59eb7e7dcfe589c763db6c7.html|Fatyga|Florian /Fatyga/|26 APR 1844|Kije, Polska|21 JAN 1905|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/e/8/e779f969a347fe6ca3255ef018e.html|[Private]|[Private] /[Private]/|||||
+ppl/2/a/e779f96958d391809b038cf86a2.html|[Private]|[Private] /[Private]/|||||
+ppl/b/c/105a6b43d4211be4b0886660cbcb.html|Müller|Rosalie /Müller/|ABT 1772||13 OCT 1842||
+ppl/f/1/f3d1eb383566e67641ed6a6a21f.html|Sibińska|Marianna /Sibińska/|2 FEB 1825||||
+ppl/4/8/1052b1ed290050361654bab04684.html|Malharczyk|Ursula /Malharczyk/|19 OCT 1722|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/e/d/101095d4a3ef1deacf6b8807e0de.html|Parusel|Eva /Parusel/|22 DEC 1767|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/5/a/fb03ed95222197498492a7150a5.html|Thlatlik|Philippus /Thlatlik/|||||
+ppl/2/a/e5e47fa523c648aca966aed68a2.html|[Private]|[Private] /[Private]/|||||
+ppl/9/f/e5e47fa7c808933e9d5a301bf9.html|Piontek|August Johann /Piontek/|14 JUL 1862|Mittel Lagiewnik, Bytom, Polska|||
+ppl/e/5/e779f9699386ec951c5cddcdb5e.html|Chudzicka|Józefa /Chudzicka/|||||
+ppl/0/3/ef62b7da3746d547b2bc7072530.html|Kielesiński|Wojciech /Kielesiński/|||AFT 12 JAN 1857||
+ppl/f/6/10528c8093cc219c2837985dd26f.html|Malharczyk|Johann /Malharczyk/|3 MAY 1793|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/0/4/e5e47fa7f8d15cd444dd8351240.html|Moczygemba| /Moczygemba/|||||
+ppl/f/3/e6313b4c14921a1acd9fca10c3f.html|Rudolf|Julianna /Rudolf/|ABT FEB 1795|Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska|19 APR 1877|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|
+ppl/d/0/e5e47fa63d91e94220b38824e0d.html|[Private]|[Private] /[Private]/|||||
+ppl/9/c/e5e4936ca5d162e2e1657494ac9.html|Podsiadło|Stanisława /Podsiadło/ babka Suchankowa|17 APR 1911|Czeladź, Polska|||
+ppl/8/7/e5e47fa78c04b06c354aaa21578.html|[Private]|[Private] /[Private]/|||||
+ppl/7/c/ea31454c3b269915275ca93a9c7.html|[Private]|[Private] /[Private]/|||||
+ppl/d/1/e9b27c7b94a383405d4a3ae981d.html|Fatyga|Tekla /Fatyga/|1 AUG 1787|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/7/4/e601ecdbd9725371423513f8347.html|Durschlag|Franz /Durschlag/|||||
+ppl/4/6/e779f96927370673bc402a42264.html|[Private]|[Private] /[Private]/|||||
+ppl/2/3/e78d61003aca3cfeeb32a65c32.html|Schulz|Marie /Schulz/|ABT 1838||||
+ppl/3/b/e779f9698965e3f6115a0ccceb3.html|[Private]|[Private] /[Private]/|||||
+ppl/1/6/f99a8f121cd6fdfe02985216061.html|Nagel|Johann /Nagel/|||||
+ppl/9/c/e9bd1b079d227c1198a3d1f5bc9.html|[Private]|[Private] /[Private]/|||||
+ppl/9/c/e779f96947a28babce54eb359c9.html|[Private]|[Private] /[Private]/|||||
+ppl/4/8/f94a7c112141391073c23ff1d84.html|[Private]|[Private] /[Private]/|||||
+ppl/b/7/e779f9699834466fd26d7b0617b.html|Chudzicka|Maria /Chudzicka/|ABT 1899||||
+ppl/8/e/e779f968faf7f2ed1a446c2f3e8.html|[Private]|[Private] /[Private]/|||||
+ppl/4/3/e847fda34215901a80b9c070834.html|Polloczek|Marie /Polloczek/|13 JAN 1869|Wirek, Ruda Śląska, woj. śląskie, Polska|||
+ppl/b/b/f94a7c107ee2c9eddf5c823acbb.html|[Private]|[Private] /[Private]/|||||
+ppl/1/b/10522c277b2f6903770bc4a1bdb1.html|Parusel|Georg /Parusel/|||||
+ppl/b/a/e5e47fa7d2013d1df38fbe3f4ab.html|[Private]|[Private] /[Private]/|||||
+ppl/6/9/e5e47fa855457e3a15e57fff296.html|[Private]|[Private] /[Private]/|||||
+ppl/1/0/e5e4936ce4462ddfedb9bb5d801.html|[Private]|[Private] /[Private]/|||||
+ppl/3/6/e779f9698143329e6c3001cc663.html|[Private]|[Private] /[Private]/|||||
+ppl/2/b/ea2474660f7701c143811d373b2.html|Powałka|Magdalena /Powałka/|||||
+ppl/7/7/e60230167aa73e95d5110fed877.html|Piecha|Dorota /Piecha/|||||
+ppl/6/0/f94a7c11131218ebff7c61e9006.html|Droogon|Joseph /Droogon/|1892|Poland|||
+ppl/7/1/e5e47fa6f1a194ff36d37d3b517.html|[Private]|[Private] /[Private]/|||||
+ppl/f/6/e5e47fa83d857acd1ce8f3fcd6f.html|[Private]|[Private] /[Private]/|||||
+ppl/4/f/e5e4936c47972592242ac680af4.html|[Private]|[Private] /[Private]/|||||
+ppl/b/3/e5e47fa6de372c556dd217ca23b.html|Zawistowski|Adam /Zawistowski/|||||
+ppl/b/3/1052623fbb75102c23e3e96bdb3b.html|Nańdzyk|Karoline /Nańdzyk/|||||
+ppl/c/9/e779f9698cb4f0a82d88113bb9c.html|[Private]|[Private] /[Private]/|||||
+ppl/d/c/e9b27a08bbf367bc1d7e44ce3cd.html|Fatyga|Barbara /Fatyga/|30 NOV 1783|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/a/7/e5e4936d1bd5ab915a94bee0f7a.html|[Private]|[Private] /[Private]/|||||
+ppl/5/0/e5e4936cf0c6d98f92e937d6305.html|[Private]|[Private] /[Private]/|||||
+ppl/a/4/e5e47fa84be47e6593318ccd14a.html|[Private]|[Private] /[Private]/|||||
+ppl/1/a/e5e4936d3f67f6a7fd573bcd1a1.html|Sibiński|Michał /Sibiński/|16 SEP 1910||||
+ppl/d/f/e96fa56f8b7294a79ab4470ccfd.html|Borkowa|Magdalena /Borkowa/|ABT 1770||5 OCT 1830|Borszowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/0/e/e5e47fa51a61a0408a20155b1e0.html|[Private]|[Private] /[Private]/|||||
+ppl/f/8/e779f9694ed6d49451d7072b28f.html|[Private]|[Private] /[Private]/|||||
+ppl/2/4/1055cf16c0166540a23dd4b02942.html|Schemurin|Anna /Schemurin/|||||
+ppl/5/a/e819be359457a4354696c5504a5.html|Waniurka|Joseph /Waniurka/|ABT 1820||28 SEP 1852|Ignatzdorf, Katowice, woj. śląskie, Polska|
+ppl/d/3/e7a5d6df39869750c8a391f9d3d.html|[Private]|[Private] /[Private]/|||||
+ppl/d/a/ee94a1399ce6ab76467bc3019ad.html|[Private]|[Private] /[Private]/|||||
+ppl/1/c/f94a7c10dd0457b4c60141c4bc1.html|[Private]|[Private] /[Private]/|||||
+ppl/3/0/f6e5c73d41b3a912f7d5cf89803.html|Thomaschny|Jacob /Thomaschny/|28 APR 1749|Rybnik, rybnicki, woj. śląskie, Polska|12 SEP 1825|Rybnik, rybnicki, woj. śląskie, Polska|
+ppl/0/8/e779f9693b83a8f29ad420f0580.html|[Private]|[Private] /[Private]/|||||
+ppl/2/8/e5e47fa5b1043487cec02aac82.html|Solorz|Juliusz /Solorz/|20 DEC 1860|Paruszowiec, Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/3/d/e844d1e092258928466710d6cd3.html|Halama|Albert /Halama/|3 JUL 1875|Lipiny, Świętochłowice, Polska|||
+ppl/f/9/e9ad36c8fdf42ef062d309c4e9f.html|Fatyga|Marianna /Fatyga/|9 APR 1779|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/9/5/e5e47fa84dc63915332fb775959.html|Solorz|Adelheid /Solorz/|1900||||
+ppl/a/e/e5e4936d7e72ab3258f3265faea.html|[Private]|[Private] /[Private]/|||||
+ppl/c/e/e631c3939b12f6b6975c30264ec.html|Nagel|Carolina /Nagel/|12 FEB 1834|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/4/b/e6022426d5869ae9e3bac6795b4.html|[Private]|[Private] /[Private]/|||||
+ppl/7/5/e779f969a13231c1e748ed58a57.html|[Private]|[Private] /[Private]/|||||
+ppl/5/1/e779f96917f2b31542e81361615.html|[Private]|[Private] /[Private]/|||||
+ppl/d/e/e5e47fa5480777d826332ec3bed.html|Gruschka|Josefa /Gruschka/|30 OCT 1872|Ignatzdorf, Katowice, woj. śląskie, Polska|||
+ppl/2/9/e7bd50677a6437ff1de5e212d92.html|Zieliński|Theopil /Zieliński/|1864||||
+ppl/c/6/1052b20c602478fd51c628036d6c.html|Malharczyk|Laurentig /Malharczyk/|3 AUG 1721|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/a/6/e5e4936cd544fa6ff96c07fc96a.html|[Private]|[Private] /[Private]/|||||
+ppl/0/f/e5e47fa7abf382a0b518c185df0.html|Moczygemba|Johann /Moczygemba/|26 MAR 1835|Sośnicowice, Polska|||
+ppl/0/9/f8f05bfce8d30919c277acd2a90.html|[Private]|[Private] /[Private]/|||||
+ppl/0/8/e5e47fa63a7489fd860f199d280.html|[Private]|[Private] /[Private]/|||||
+ppl/e/1/ea315ec8f7230c57bc09119631e.html|[Private]|[Private] /[Private]/|||||
+ppl/1/8/e5e47fa6a3740bc7bf2da92f281.html|[Private]|[Private] /[Private]/|||||
+ppl/4/b/1055cecbbef21b17d91a050559b4.html|Parusel|Hedwig /Parusel/|14 OCT 1779|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/c/8/e7bd51d09f64f25e5e521f3738c.html|Zieliński|Leon /Zieliński/|1865||||
+ppl/c/5/ed72e85b92aedad727463afb5c.html|[Private]|[Private] /[Private]/|||||
+ppl/6/c/e5e4936ce12781094c2bc5f1ec6.html|[Private]|[Private] /[Private]/|||||
+ppl/3/f/1055cf055e1926daa8e385fe6ff3.html|Parusel|Tekla /Parusel/|13 SEP 1783|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/e/5/e819ee3236540ae809a448995e.html|Schwammel|Antonie /Schwammel/|||||
+ppl/e/d/e7a5a0cd700224a7035269bade.html|Madejczyk|Franciszka /Madejczyk/|2 APR 1851|Dom nr 8, Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/4/4/e601f209732479c87bcb5e98e44.html|Durschlag|August /Durschlag/|||||
+ppl/1/a/f4f45762b262e8fb0012929a9a1.html|Karasek|Franciszka /Karasek/|ABT 1786||||
+ppl/7/6/e5e47fa5f8e488c8a77aaee3967.html|Poloczek|Paweł Antoni /Poloczek/ Paul|5 MAY 1902|Chropaczów, Świętochłowice, Polska|||
+ppl/e/a/f01384224d176585c5c1d8dadae.html|Salamon|Tekla /Salamon/|||BEF 1809||
+ppl/6/5/e86ad13618d24b4ed00301d0956.html|Polloczek|Franciska /Polloczek/|27 APR 1871|Wirek, Ruda Śląska, woj. śląskie, Polska|19 JAN 1873|Wirek, Ruda Śląska, woj. śląskie, Polska|
+ppl/d/6/e779f9699e0b2b1204ec3ed56d.html|[Private]|[Private] /[Private]/|||||
+ppl/c/d/e601e920cbb76d1857773b9cadc.html|[Private]|[Private] /[Private]/|||||
+ppl/0/2/e607e8b332d7a488b55ded85a20.html|[Private]|[Private] /[Private]/|||||
+ppl/1/9/e5e47fa75d11038f7f1bb206991.html|[Private]|[Private] /[Private]/|||||
+ppl/1/6/1055cf5fae2079409565c3a18d61.html|Parusel|Joseph /Parusel/|20 OCT 1785|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/8/4/f2b098b0c795d4e8445e60bf748.html|[Private]|[Private] /[Private]/|||||
+ppl/b/5/ecbeb7e3d0848b68dd5603d625b.html||Katarzyna //|||||
+ppl/c/1/e779f9698ec636ce7ea99a92c1c.html|[Private]|[Private] /[Private]/|||||
+ppl/0/5/e7bd4d26f273a0016248a26c150.html|Zieliński|Andreas /Zieliński/|1855||||
+ppl/7/0/100f339c8485564ba8127d718f07.html|Hein|Jan /Hein/|||||
+ppl/4/5/e688f805ccf2d53e8f17501d454.html|Wentland|Franciszek /Wentland/|ABT 1810|Kiączyn, Polska|29 MAY 1868|Stare, Polska|
+ppl/5/a/e8ee9f20534625b097da0d44ca5.html|Podsiadło|Antoni /Podsiadło/|9 JUN 1908|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|21 SEP 1908|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/1/1/e9bd1b726052893415b25ad1311.html|[Private]|[Private] /[Private]/|||||
+ppl/c/9/e779f96976f33e82b95b4750f9c.html|[Private]|[Private] /[Private]/|||||
+ppl/5/d/e5e47fa6240401ec95285e868d5.html|[Private]|[Private] /[Private]/|||||
+ppl/f/d/e779f969950c795928c50f57df.html|Chudzicki|Wojciech /Chudzicki/|||||
+ppl/6/9/e5e47fa7b9b664e2319c3793796.html|Musiol|Eduard /Musiol/|12 OCT 1861|Bitschin (Bycina), Polska|||
+ppl/c/4/e5e47fa5bb044fe3e656016a24c.html|Chruszcz|Maria Anna /Chruszcz/ Oma|18 SEP 1864|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/9/a/e5e4936d4dc296322dffd2d1ea9.html|[Private]|[Private] /[Private]/|||||
+ppl/8/3/fbe2025ac593ec2f5cf36923838.html|[Private]|[Private] /[Private]/|||||
+ppl/b/a/e5e4936d4322fbfb42570dea9ab.html|Zielińska|Katarzyna /Zielińska/|10 SEP 1867|Lubocheń, Polska|||
+ppl/8/e/fb0ceed7fac1fa7f564251fbe8.html|Suchanek|Paulina /Suchanek/|12 JAN 1830|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/7/8/fbdec4219f76ddee54fc08d0487.html|[Private]|[Private] /[Private]/|||||
+ppl/f/7/e779f96992d6ef940929671cf7f.html|Chudzicka|Elżbieta /Chudzicka/|22 SEP 1877|Zagorzany, Polska|||
+ppl/f/3/f3b8fb844739667264e25c13f.html|Sibińska|Marianna /Sibińska/|1750||AFT 1791||
+ppl/d/c/e6022b88304430551db5c5dd0cd.html|[Private]|[Private] /[Private]/|||||
+ppl/b/7/e5e4936c5f4765a12b398c1c97b.html|Huńka|Ryszard Bronisław /Huńka/|4 FEB 1922|Lwów, Ukraina|30 JAN 2009|Częstochowa, Polska|
+ppl/d/0/e5e47fa7b045006b03d524b6c0d.html|Nagel|Johanna /Nagel/|16 MAY 1837|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/d/8/e602188ba5c4f8002e99b902c8d.html|Solorz|Gerhard /Solorz/|1907||||
+ppl/4/6/e60231187da75fb14bec3e4d164.html|[Private]|[Private] /[Private]/|||||
+ppl/a/4/e5e4936d0373b15efc6f2204b4a.html|Sibiński|Edmund Teodor /Sibiński/|||||
+ppl/b/9/e996983448330cdb4bf9a818f9b.html|Fatyga|Florian /Fatyga/|4 APR 1777|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/8/a/e5e47fa4efd584b37ca838435a8.html|[Private]|[Private] /[Private]/|||||
+ppl/e/9/e5e4936cbed473c2ae62043b89e.html|[Private]|[Private] /[Private]/|||||
+ppl/f/b/e5e47fa783d22c14f2ce0859abf.html|[Private]|[Private] /[Private]/|||||
+ppl/2/b/e5e4936d5ea631c242c2e0b27b2.html|Podsiadło|Matylda /Podsiadło/|||||
+ppl/a/e/e5e4936d869c8d3e65d474faea.html|Wentladt| /Wentladt/|||||
+ppl/2/8/e7295bf2dcc34634f2d57ac3b82.html|Schulz|Johann Friedrich /Schulz/|ABT 1805|Poczdam, Marchia Brandenburska, Królestwo Prus|||
+ppl/1/e/ef762cae9056bcad98efa98a1e1.html|Cichoszczonka|Katarzyna /Cichoszczonka/|||BEF 3 FEB 1841||
+ppl/d/3/105262824e063f96af9ab847c13d.html|[Private]|[Private] /[Private]/|||||
+ppl/f/4/10528ba85c7134e4f76b86d9fd4f.html|Malharczyk|Marceli /Malharczyk/|16 JAN 1718|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|BEF 1789||
+ppl/8/7/e779f9690131c68f110018e7878.html|[Private]|[Private] /[Private]/|||||
+ppl/0/1/e5e47fa70ea4cb9d9f695442e10.html|[Private]|[Private] /[Private]/|||||
+ppl/9/3/e5e4936cf02794f9d7667f1ca39.html|[Private]|[Private] /[Private]/|||||
+ppl/1/a/e96fa8637b33d304ee6aa5e42a1.html|Kielesiński|Wojciech /Kielesiński/|||AFT 18 FEB 1828||
+ppl/6/4/e5e4936d1db713ae48a3fa2846.html|Sibiński|Ryszard /Sibiński/|||||
+ppl/a/e/e5e47fa6ed43b68573c32c941ea.html|[Private]|[Private] /[Private]/|||||
+ppl/2/5/f9040b45b3b16c21f3f08b7aa52.html|Korotusz|Jan /Korotusz/|||||
+ppl/d/6/e5e47fa867526c7ed89042e106d.html|[Private]|[Private] /[Private]/|||||
+ppl/7/9/e5e47fa57285e97471f64d34d97.html|[Private]|[Private] /[Private]/|||||
+ppl/1/c/e8365123c974c54bdf1b71ba4c1.html|Polloczek|Josef /Polloczek/|4 JUL 1833|Stanowice, Polska|22 AUG 1887|Małe Zabrze, Zabrze, woj. śląskie, Polska|
+ppl/3/5/fb071f1987967f5b4f5e857cb53.html|Durschlag|Andreas /Durschlag/||Skoczów, cieszyński, woj. śląskie, Polska|||
+ppl/4/b/fb0cee39bcb58253198908824b4.html|Suchanek|Marcin /Suchanek/|1 NOV 1811|Wólka, Jędrzejów, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/9/2/fbe53ae434e1b7f775c7ad32a29.html|Sławik|Wiktoria /Sławik/|17 JAN 1891|Czukiew, rejon samborski, obwód lwowski, Ukraina|||
+ppl/f/8/e5e4936d2c1a272cefde22d98f.html|[Private]|[Private] /[Private]/|||||
+ppl/c/f/e6022b33102b92b77daa6534fc.html|Piecha| /Piecha/|||||
+ppl/d/1/e7a5d6951406347ca4ea4e4bc1d.html|[Private]|[Private] /[Private]/|||||
+ppl/f/4/e5e47fa5f5c7e8442f254ca744f.html|[Private]|[Private] /[Private]/|||||
+ppl/e/d/e601e869b4943e10d029620c0de.html|[Private]|[Private] /[Private]/|||||
+ppl/b/5/e5e4936c6b25020792d1b5a875b.html|Sibińska|Stefania /Sibińska/|15 SEP 1928|Oborniki, pow. obornicki, woj. wielkopolskie, Polska|23 APR 1979|Kędzierzyn-Koźle, woj. opolskie, Polska|
+ppl/7/f/fb03f0e16b172ce0421d4804f7.html|Lanczyk|Joannes /Lanczyk/||Radzieiow|||
+ppl/f/6/e779f969862723e9c239b59106f.html|[Private]|[Private] /[Private]/|||||
+ppl/f/9/1055cff70ac465590cb403a75e9f.html|Parusel|Marianna /Parusel/|2 JUL 1793|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/f/3/e99059391d84432f7b2411c873f.html|Stopińska|Katarzyna /Stopińska/|ABT 1822|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|BEF 5 FEB 1872||
+ppl/2/9/e5e47fa4ccc2417528fd5293592.html|[Private]|[Private] /[Private]/|||||
+ppl/4/a/e5e47fa75a937b1cea033cfcda4.html|[Private]|[Private] /[Private]/|||||
+ppl/9/1/e912e9c05643e0579d2b5c65a19.html|[Private]|[Private] /[Private]/|||||
+ppl/e/d/e5e47fa640b26bf30e3f1a085de.html|[Private]|[Private] /[Private]/|||||
+ppl/9/2/e5e47fa464c4e126824ebbbbc29.html|[Private]|[Private] /[Private]/|||||
+ppl/d/c/e9905569b243683aa539e614fcd.html|Fatyga|Wojciech /Fatyga/|28 MAR 1817|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|30 JAN 1872|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/a/5/e779f969484777b54908bbf545a.html|Chudzicka|Julianna /Chudzicka/|15 MAY 1875|Zagorzany, Polska|EST 1917||
+ppl/d/9/e779f96975f261837887f3e1f9d.html|[Private]|[Private] /[Private]/|||||
+ppl/8/a/105261d7a1b4661431ac0bdc15a8.html|Rymiorz|Rufinus /Rymiorz/|29 NOV 1870|Roździeń, Katowice, woj. śląskie, Polska|21 JUN 1941|Szopienice, Katowice, woj. śląskie, Polska|
+ppl/2/9/e630b3ea73655cf0d844248ab92.html|Moczygemba|Joseph /Moczygemba/|||||
+ppl/3/1/e5e4936cda434548731355ccc13.html|[Private]|[Private] /[Private]/|||||
+ppl/c/e/eea39d7eaa97f7fd7386059b1ec.html|Kudła|Jakub /Kudła/|||||
+ppl/6/b/e779f9693f56194e0b8c75d8ab6.html|Sławik|Agnieszka /Sławik/|26 OCT 1905|Czukiew, rejon samborski, obwód lwowski, Ukraina|||
+ppl/2/c/e5e47fa681c3153efbe75372fc2.html|Bek|Józef /Bek/|15 SEP 1905||||
+ppl/f/5/e5e47fa71ca329a4f1cf910155f.html|[Private]|[Private] /[Private]/|||||
+ppl/c/3/e5e4936ceda7749b25048989c3c.html|[Private]|[Private] /[Private]/|||||
+ppl/3/3/f29de38c2863cbda7b6c8199533.html|[Private]|[Private] /[Private]/|||||
+ppl/4/8/e779f9699c0344c71885425bc84.html|Gaweł|Jan /Gaweł/|10 FEB 1897||||
+ppl/b/d/e779f9697d552aa9c90814ce3db.html|[Private]|[Private] /[Private]/|||||
+ppl/9/e/e6f5d1be736274d093e01abe9e9.html|[Private]|[Private] /[Private]/|||||
+ppl/b/7/e5e4936ccc86623e8487bebe97b.html|[Private]|[Private] /[Private]/|||||
+ppl/8/d/e779f9694fb358b7f5797fde8d8.html|[Private]|[Private] /[Private]/|||||
+ppl/e/5/e5e47fa81da169679e76ed4175e.html|[Private]|[Private] /[Private]/|||||
+ppl/0/9/e5e4936d89b60517c7dc5bfe690.html|[Private]|[Private] /[Private]/|||||
+ppl/c/3/e5e47fa52fa3aaf1e885a3d013c.html|[Private]|[Private] /[Private]/|||||
+ppl/d/2/1052b1c5582518f8d57fe9b00d2d.html|Malharczyk|Valentin /Malharczyk/|9 FEB 1724|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/2/4/e7808c177a6565a242fd3174642.html|Wincek|Olga /Wincek/|ABT 1 JAN 1870||24 JUN 1870|Nowy Bytom, Ruda Śląska, woj. śląskie, Polska|
+ppl/9/c/e601ed2769e1d0f455d347c39c9.html|Durschlag|Marie /Durschlag/|||||
+ppl/3/5/e6021bbb2212ea12c8f92c36f53.html|[Private]|[Private] /[Private]/|||||
+ppl/b/b/e5e47fa5ee4e9fe2f01dc5eabb.html|Poloczek|Łucja /Poloczek/|||||
+ppl/a/5/fbdec8a631b2839999ae7e4105a.html|[Private]|[Private] /[Private]/|||||
+ppl/f/0/f99a8e2737c12cc895cd7623d0f.html|Nagel|Joseph /Nagel/|||||
+ppl/4/5/f94a7c10d3d7db0bf0d6db32954.html|Bauman|John /Bauman/||New York, United States|28 NOV 2004|Nassau, New york|
+ppl/3/3/e5e47fa618c1760d8ca2867d733.html|[Private]|[Private] /[Private]/|||||
+ppl/4/7/1055ce89ad044ed3e40cdf581974.html|Parusel|Paul /Parusel/|12 JAN 1772|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/9/d/e5e4936cd2269475037ec7dc8d9.html|[Private]|[Private] /[Private]/|||||
+ppl/9/3/e5e47fa83f647d3bf857c72f939.html|[Private]|[Private] /[Private]/|||||
+ppl/9/7/e5e47fa6e1f1ef327ada9021679.html|[Private]|[Private] /[Private]/|||||
+ppl/e/c/e6023207f6d4da770c33efaf4ce.html|[Private]|[Private] /[Private]/|||||
+ppl/a/8/e779f9698e65895efe85b28be8a.html|[Private]|[Private] /[Private]/|||||
+ppl/2/9/f94a7c10e9650c334626e8a8192.html|[Private]|[Private] /[Private]/|||||
+ppl/6/d/f8f05e209ad3b1348f44c15b4d6.html|[Private]|[Private] /[Private]/|||||
+ppl/5/2/e5e47fa4f952edb383bac559625.html|[Private]|[Private] /[Private]/|||||
+ppl/d/b/fbeb3a4dc1c2d12db6c3ab700bd.html|Martyniak|Teodor /Martyniak/|||||
+ppl/2/2/e5e47fa757768f450c477e3ff22.html|[Private]|[Private] /[Private]/|||||
+ppl/b/3/e5e4936cc1549826dc885d67a3b.html|[Private]|[Private] /[Private]/|||||
+ppl/5/3/e5e47fa61be3d66a7f3233cb735.html|[Private]|[Private] /[Private]/|||||
+ppl/e/3/ea363aadcfd3336c0c4b4e0653e.html|[Private]|[Private] /[Private]/|||||
+ppl/1/a/e779f9698bb6fbef384f6c4fa1.html|Swatek|Jan /Swatek/|ABT 1932||6 MAR 2013||
+ppl/9/2/e779f9695845c98496e0f4d2f29.html|[Private]|[Private] /[Private]/|||||
+ppl/b/b/1018dbb0be42158e2d13829fbdbb.html|[Private]|[Private] /[Private]/|||||
+ppl/0/3/e941fa95831321abc99bf0abc30.html|Jakubczyk|Anna /Jakubczyk/|ABT 1843|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|14 APR 1902|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/6/6/e873ca08e8b36352317d6e3b166.html|Poloczek|Paul /Poloczek/|||||
+ppl/c/2/f0f144ef82d7b28a2f5b1bf922c.html|Juryssek|Magdalena /Juryssek/|ABT 1800|Lyski, Lyski, rybnicki, woj. śląskie, Polska|||
+ppl/d/8/e8df60823cc39bac678eb5b3f8d.html|Kielesińska|Marianna /Kielesińska/|ABT 1845||||
+ppl/8/c/10528e2fcda26f7f969d9ea237c8.html|Driok|Marina /Driok/|||||
+ppl/4/5/e779f9691cd306b157d1237f954.html|[Private]|[Private] /[Private]/|||||
+ppl/7/8/e5e47fa77bb3479cab96a402d87.html|[Private]|[Private] /[Private]/|||||
+ppl/1/b/e779f9698aa5e408750386910b1.html|Kopeć|Marianna /Kopeć/|||||
+ppl/d/9/fb03f4cb8e0674a0011daeed69d.html|Adleriana|Rozalia /Adleriana/||Radzieiow|||
+ppl/3/d/e5e47fa458e3b139a01fbd1e6d3.html|Wincek|Weronika Barbara /Wincek/|27 SEP 1911|Świętochłowice, Polska|||
+ppl/d/a/f3b8fee11f43d71211decdd55ad.html|Sibiński|Benedykt /Sibiński/|ABT 1774||||
+ppl/7/6/e5e47fa4534717624ad5d2a4467.html|Poloczek|Teodor Augustyn /Poloczek/|9 NOV 1906|Chropaczów, Świętochłowice, Polska|||
+ppl/c/a/e607e8834365cce29af2e89f8ac.html|[Private]|[Private] /[Private]/|||||
+ppl/1/7/e5e4936c53646853b0fc93be371.html|[Private]|[Private] /[Private]/|||||
+ppl/8/3/e996b8c6e1f48498d2cf5e87438.html|Gancarzanka|Zofia /Gancarzanka/|ABT 1760||27 FEB 1805|Kije, Polska|
+ppl/3/b/f2b0987be581e0841410a0e9cb3.html|[Private]|[Private] /[Private]/|||||
+ppl/e/6/e5e4936c07e7884a936c70ab16e.html|[Private]|[Private] /[Private]/|||||
+ppl/6/a/f3d1fb5eeb734bfd76ade4284a6.html||Agata //|ABT 1763||||
+ppl/1/2/e5e47fa650f63aff7f01d860b21.html|[Private]|[Private] /[Private]/|||||
+ppl/d/e/e5e47fa57d23b76b3344c418ed.html|Wincek|Aniela /Wincek/ Gela|||||
+ppl/9/f/f94a7c10484c4a7610ef3f7ef9.html|Frost|Florence /Frost/||New York|10 NOV 1993|Nassau, New York|
+ppl/9/8/e779f96938eb5873e81801c089.html|[Private]|[Private] /[Private]/|||||
+ppl/4/0/e5e47fa7b182cfa8d773d458704.html|Moczygemba|Franzisca Selma /Moczygemba/|4 OCT 1869|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/a/7/e601ebe985d3461a30e7d46567a.html|Durschlag|Joseph /Durschlag/|||||
+ppl/c/a/e779f9695f412e50f1a097210ac.html|[Private]|[Private] /[Private]/|||||
+ppl/3/a/e5e4936d8914d4a1a2c92ad20a3.html|[Private]|[Private] /[Private]/|||||
+ppl/8/3/e5e47fa67496228d5400be8cf38.html|[Private]|[Private] /[Private]/|||||
+ppl/c/8/e996992d5a91e8a99094bb1fa8c.html|Kudła|Katarzyna /Kudła/|11 APR 1772|Kokot, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/6/4/e6dbec0879248501ae353069b46.html|Wyrębski|Piotr /Wyrębski/|ABT 1783|Salamony, Czajków, ostrzeszowski, woj. wielkopolskie, Polska|25 JAN 1844|Salamony, Czajków, ostrzeszowski, woj. wielkopolskie, Polska|
+ppl/1/1/e779f96943b28b81749942da611.html|[Private]|[Private] /[Private]/|||||
+ppl/2/b/f94a7c10e64cc3b7e17e2649b2.html|[Private]|[Private] /[Private]/|||||
+ppl/1/9/e5e47fa7beb6160f6722c060391.html|Bednarek|Johanna /Bednarek/|||||
+ppl/5/2/e5e4936c8b91d8b64fa145ced25.html|[Private]|[Private] /[Private]/|||||
+ppl/8/1/e5e47fa837e272e878eaea08318.html|[Private]|[Private] /[Private]/|||||
+ppl/7/0/e5e47fa727e6afd26215bd81e07.html|[Private]|[Private] /[Private]/|||||
+ppl/a/2/e5e4936d55e4c33eaa8a9d7342a.html|[Private]|[Private] /[Private]/|||||
+ppl/8/3/e5e4936d5546b6001a81b50cd38.html|[Private]|[Private] /[Private]/|||||
+ppl/d/b/e6023425eb6241b1cdd0ebba1bd.html|[Private]|[Private] /[Private]/|||||
+ppl/7/2/e779f96981b1f24a4ae4d0a5e27.html|[Private]|[Private] /[Private]/|||||
+ppl/d/3/e779f9699ee247740a923e6743d.html|[Private]|[Private] /[Private]/|||||
+ppl/b/b/e5e4936d28541cb177744cd30bb.html|[Private]|[Private] /[Private]/|||||
+ppl/c/7/e5e47fa558e7ef87d6c33ab67c.html|Gaida|Edwin /Gaida/|||||
+ppl/3/c/e779f9697926d3af1029db3cfc3.html|[Private]|[Private] /[Private]/|||||
+ppl/d/6/e779f96996f403ce2d674a6ff6d.html|Czajkowski|Andrzej /Czajkowski/|10 NOV 1883|Zagorzany, Polska|1963||
+ppl/e/8/e779f96997d5601685227ab678e.html|| //|||||
+ppl/6/e/e9a0723a41e77aa4b985367c6e6.html|Fatyga|Jakub /Fatyga/|ABT 1734||23 AUG 1794|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|
+ppl/c/b/e5e47fa416b11cac04062a95ebc.html|[Private]|[Private] /[Private]/|||||
+ppl/6/d/e5e47fa82a3216d027e8367cd6.html|Solorz|Emil /Solorz/|1892||1892||
+ppl/8/7/e9bd13d443f7d9a1c637e2b5c78.html|[Private]|[Private] /[Private]/|||||
+ppl/4/4/e5e47fa74376cd88942b1965844.html|[Private]|[Private] /[Private]/|||||
+ppl/0/d/f94a7c1115d1d917e8a0a832ad0.html|Passaretti|Angelina /Passaretti/|1939|||Vineland, Cumberland, New Jersey, United States|
+ppl/7/a/fbe53a1bb6c2455478ca30d91a7.html|Sławik|Katarzyna /Sławik/|18 JUN 1889|Czukiew, rejon samborski, obwód lwowski, Ukraina|||
+ppl/6/0/e5e47fa7bffbd4fbff38388e06.html|Moczygemba|Philomena Marie /Moczygemba/|14 JUL 1865|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/8/c/e5e47fa831a6cae74a4c10768c8.html|[Private]|[Private] /[Private]/|||||
+ppl/1/2/fb0720402623ef1665429e39321.html|Bajer|Martini /Bajer/|||||
+ppl/e/c/fbdec4668f675895c516eb83dce.html|Gawrońska|Maria /Gawrońska/|2 JUL 1903||19 FEB 1980||
+ppl/1/f/f9040ba82c0127e81010e1b7df1.html|Kwaśniewicz|Barbara /Kwaśniewicz/|||||
+ppl/3/8/100f32cf21fc48ddc80424696183.html|Pielot|Maria /Pielot/|||||
+ppl/1/f/e779f9690a312cbed03122366f1.html|[Private]|[Private] /[Private]/|||||
+ppl/a/b/e5e47fa5fac3708b22023b33eba.html|[Private]|[Private] /[Private]/|||||
+ppl/a/f/e779f96919a47a56df1c8d84fa.html|[Private]|[Private] /[Private]/|||||
+ppl/7/9/ed72e8296ae42986b452e624797.html|[Private]|[Private] /[Private]/|||||
+ppl/6/b/ea045a89ea45bd9193744f700b6.html|Madejczyk|Baltazar /Madejczyk/|1756|Chroberz, Złota, pińczowski, woj. świętokrzyskie, Polska|7 OCT 1830|Dom nr 30, Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/8/b/e601ed93af421d3946a6d0e31b8.html|Durschlag|Viktor /Durschlag/|||||
+ppl/d/f/f6e5cab592d73c037b0e038f6fd.html|Kleczkowa|Katarzyna /Kleczkowa/|||||
+ppl/a/e/f94a7c10b8a288a16aa92284aea.html|[Private]|[Private] /[Private]/|||||
+ppl/1/c/e96f8b9a12b34cefcd4248c69c1.html|Podsiadło|Marcin /Podsiadło/|16 OCT 1807|Dom nr 23, Borszowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/7/4/e5e47fa75f93224464c219c1047.html|Wischkowski|Franzisca /Wischkowski/|||||
+ppl/d/a/f02545db40323bb452f4f8e21ad.html|Stępień|Maciej /Stępień/|||||
+ppl/9/c/e5e47fa55346ab846a14803e7c9.html|[Private]|[Private] /[Private]/|||||
+ppl/f/1/e779f969a5554ddcfddf0e2c11f.html|[Private]|[Private] /[Private]/|||||
+ppl/f/4/f3c2f3613c96bedb10169d98a4f.html|Sibiński|Mikołaj /Sibiński/|ABT 1800||||
+ppl/e/f/e602323d1ed3d46c36a029c57fe.html|[Private]|[Private] /[Private]/|||||
+ppl/9/f/e779f96914522c8539ad8a017f9.html|[Private]|[Private] /[Private]/|||||
+ppl/a/b/e5e4936cbd92b16340a0d4c5cba.html|Podsiadło|Andrzej /Podsiadło/|31 OCT 1880|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/d/b/e779f969a5d711cc20def1ac0bd.html|[Private]|[Private] /[Private]/|||||
+ppl/2/a/e5e4936caa315ed61a85286c4a2.html|Suchanek|Mieczysław /Suchanek/|1 JAN 1908|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/8/7/10522c388ade7bffc141dfbbb678.html|Kuloza|Valentin /Kuloza/|||BEF 1767||
+ppl/1/9/e5e47fa64d311269eadb553a391.html|[Private]|[Private] /[Private]/|||||
+ppl/d/5/e7a5d994c4e46f4561b0e3def5d.html|[Private]|[Private] /[Private]/|||||
+ppl/8/b/e779f9695dc712347aaaf5c05b8.html|[Private]|[Private] /[Private]/|||||
+ppl/2/2/e5e47fa7fbe545357e976d0df22.html|Moczygemba| /Moczygemba/|||||
+ppl/2/a/1052b0e6db2f7c2c97fbc63ae6a2.html|Malharczyk|Agatha /Malharczyk/|5 FEB 1747|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/1/e/fbdec6ac55928f544c758f7ce1.html|Rozmarynowska|Agnieszka /Rozmarynowska/|22 OCT 1922||15 JUN 2001||
+ppl/c/5/ee8ddc3dadf5204084193ef615c.html|Kielesińska|Marianna /Kielesińska/|ABT 1838|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|AFT 1887||
+ppl/5/d/e5e47fa6c0431d198e4ecd7e3d5.html|[Private]|[Private] /[Private]/|||||
+ppl/1/6/e5e4936cd5e71c6db624ea6cf61.html|[Private]|[Private] /[Private]/|||||
+ppl/1/5/e5e47fa79386d18ae6d7726b851.html|Wincek|Johann /Wincek/|||||
+ppl/9/1/f94a7c10b973ccd03e64b0c8119.html|[Private]|[Private] /[Private]/|||||
+ppl/6/5/1033c36210576c4e1d9c314e0156.html|Łukasik|Rozalia /Łukasik/|||AFT 30 MAY 1846||
+ppl/5/e/e779f9699ab71ef78353a39e4e5.html|Kulik|Józefa /Kulik/|||||
+ppl/4/2/ee94dad3684239efb54a8d62e24.html|Tomaschno|Johanna /Tomaschno/|21 MAR 1814|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/8/8/e779f96991b19e249bfa3f3ca88.html|Chudzicki|Michał /Chudzicki/|ABT 1836||||
+ppl/6/b/ea2476ed6f9311e67bbf5f57bb6.html|Kuczma|Łucja /Kuczma/|ABT 1740||3 DEC 1811|Rębów, Kije, pińczowski, woj. świętokrzyskie, Polska|
+ppl/b/f/f94a7c0fd286224d96e6d2643fb.html|[Private]|[Private] /[Private]/|||||
+ppl/3/c/e5e47fa76175a7704e4ef1b8bc3.html|Wincek|Fryderyk /Wincek/|13 DEC 1882|Nowy Bytom, Ruda Śląska, woj. śląskie, Polska|||
+ppl/f/1/e779f9698d522ead66767c3cb1f.html|[Private]|[Private] /[Private]/|||||
+ppl/4/c/e67eec8e40c2d4aaf8c8141dfc4.html|[Private]|[Private] /[Private]/|||||
+ppl/7/f/e68a943ebca3fb71fa854eadbf7.html|Skowroński|Wojciech /Skowroński/|30 MAR 1788|Komorowo, Kaźmierz, szamotulski, woj. wielkopolskie, Polska|1845|Kiączyn, Polska|
+ppl/a/1/e5e4936c8d71c013c4bc3c231a.html|[Private]|[Private] /[Private]/|||||
+ppl/b/9/e9ad21940db1b65a4d1305f549b.html|Fatyga|Kazimierz /Fatyga/|20 MAR 1770|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/3/7/e5e4936d1d1260278bd24a41b73.html|[Private]|[Private] /[Private]/|||||
+ppl/b/5/e779f968fbe2ac193d0860f595b.html|[Private]|[Private] /[Private]/|||||
+ppl/b/1/ea363b2d4a361b9c7a83c26871b.html|[Private]|[Private] /[Private]/|||||
+ppl/9/a/e605337f69a35c0fad18b4d73a9.html|[Private]|[Private] /[Private]/|||||
+ppl/d/3/e5e47fa4781721f0d24e7b4e3d.html|Matuszczyk|Henryk /Matuszczyk/|||||
+ppl/a/3/e779f969836793d61d7c669803a.html|[Private]|[Private] /[Private]/|||||
+ppl/2/7/e5e47fa673565bdab4097f5da72.html|[Private]|[Private] /[Private]/|||||
+ppl/8/9/e779f9699d862c6ea60d165b498.html|[Private]|[Private] /[Private]/|||||
+ppl/d/d/e5e47fa68d0679165a214dc5add.html|[Private]|[Private] /[Private]/|||||
+ppl/d/2/e5e4936d70255fff87233f49e2d.html|Mamaryna|Eugenia /Mamaryna/|21 DEC 1897|Barnauł, Kraj Ałtajski, Rosja|17 MAR 1949|Bytom, Polska|
+ppl/8/8/f99a8dd5c371b0666ba77e13788.html|Nagel|Carl /Nagel/|||||
+ppl/8/f/ea0f754a2545219aa341b4755f8.html|Madejczyk|Adam /Madejczyk/|||||
+ppl/0/5/e5e4936d5401957c93e3da03c50.html|[Private]|[Private] /[Private]/|||||
+ppl/f/9/e5e47fa7347202b8ad2c4db709f.html|[Private]|[Private] /[Private]/|||||
+ppl/9/a/e779f9691011581391ae8ccc3a9.html|[Private]|[Private] /[Private]/|||||
+ppl/8/3/e779f9697c67f6517ac0add1338.html|[Private]|[Private] /[Private]/|||||
+ppl/c/a/e68901afe8e28b7f62bd00c2ac.html|Kromolicka|Regina /Kromolicka/|ABT 1827||||
+ppl/7/5/e5e47fa59456229f15ef4d43c57.html|[Private]|[Private] /[Private]/|||||
+ppl/7/e/e5e47fa46f673b345b5c34b58e7.html|[Private]|[Private] /[Private]/|||||
+ppl/7/4/e5e4936ccaa217b7d40b6a58647.html|[Private]|[Private] /[Private]/|||||
+ppl/b/4/e5e47fa511a12857b7b2e9f504b.html|[Private]|[Private] /[Private]/|||||
+ppl/2/b/e779f9692521df680389a0a3bb2.html|[Private]|[Private] /[Private]/|||||
+ppl/0/0/10109616e9c5435a25253f3a1200.html|Parusel|Gregor /Parusel/|24 FEB 1782|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/2/2/e779f96944957e13325083fa022.html|[Private]|[Private] /[Private]/|||||
+ppl/6/5/e5e47fa4ae94d52d8b65657ff56.html|[Private]|[Private] /[Private]/|||||
+ppl/1/3/f94a7c103ad7c5a632f1e1cb031.html|Frost|Stanley W /Frost/||New York|1982|Queens, New York, United States|
+ppl/7/b/e779f969287b28339d876e28b7.html|Korotusz|Walenty /Korotusz/|7 OCT 1894|Czukiew, rejon samborski, obwód lwowski, Ukraina|||
+ppl/a/8/e996b89b3e5c114521c6247f8a.html|Kostoń|Franciszek /Kostoń/|ABT 1754||9 JAN 1814|Dom nr 9, Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|
+ppl/0/3/e5e4936d5906d619396ce6fcf30.html|[Private]|[Private] /[Private]/|||||
+ppl/6/8/e96fa54b70c7efcee24316bcc86.html|Podsiadło|Jakub /Podsiadło/|ABT 1770||AFT 5 OCT 1830||
+ppl/0/3/e96f8e864094d3777a729517330.html|Kieliś|Łucja /Kieliś/|24 NOV 1809|Borszowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/e/e/e779f96989f491aec59d1d4aeee.html|[Private]|[Private] /[Private]/|||||
+ppl/1/6/e5e47fa676715a6c400d8c44d61.html|[Private]|[Private] /[Private]/|||||
+ppl/d/d/e630b59e193c6896a6f77628dd.html|Nagel|Joseph /Nagel/|12 MAR 1796|Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska|17 APR 1876|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|
+ppl/5/f/e5e47fa504861c33ec7b42ebcf5.html|[Private]|[Private] /[Private]/|||||
+ppl/9/5/f3b8fce2f9c4e3d3538f108de59.html|Sibiński|Szczepan /Sibiński/|1720||AFT 1791||
+ppl/d/9/e779f9699f346c0214d1d3fb9d.html|[Private]|[Private] /[Private]/|||||
+ppl/f/4/ef82f7dbc6e401bf544a4c6c4f.html|Koch|Marianna /Koch/|ABT 1782||||
+ppl/a/2/e5e4936d28f407c7a12dee6362a.html|[Private]|[Private] /[Private]/|||||
+ppl/d/5/e5e4936d41ec945433c1aed65d.html|[Private]|[Private] /[Private]/|||||
+ppl/4/9/e779f9693ea339eabd5a75e0594.html|Wac|Józef /Wac/|15 OCT 1900|Czukiew, rejon samborski, obwód lwowski, Ukraina|||
+ppl/7/9/e836558013131b78a407f40d197.html|Halama|Carl /Halama/|||||
+ppl/d/6/e6022a59f65eb15cf80cee5a6d.html|Durschlag|Klara /Durschlag/|||||
+ppl/5/7/ef62d13f0e26844ec0e68fec75.html|Ciszkoszczonka|Katarzyna /Ciszkoszczonka/|ABT 1761||9 DEC 1812|Jakubów, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/c/9/e5e4936d4aa6d1e48c501f90f9c.html|Sibińska|Zofia /Sibińska/|16 APR 1898||||
+ppl/b/6/e5e4936d16338eb342e2be96b6b.html|[Private]|[Private] /[Private]/|||||
+ppl/a/b/fbe53ba85664c99408f351df1ba.html|Sławik|Franciszek /Sławik/|25 JAN 1894|Czukiew, rejon samborski, obwód lwowski, Ukraina|||
+ppl/c/6/e5e4936cb4d4bdc69a423eda16c.html|Suchanek|Wanda Maria /Suchanek/|||||
+ppl/1/a/e779f969a64a0cbcd0c414f2a1.html|[Private]|[Private] /[Private]/|||||
+ppl/2/5/e7a5d91b4f76eca93b09f0c8452.html|[Private]|[Private] /[Private]/|||||
+ppl/8/3/e5e4936d87d5b842f2792bc3838.html|Wentladt|Janina? /Wentladt/|||||
+ppl/d/8/e9bd6fe12d31638a4026409bc8d.html|Kielesiński|Jan /Kielesiński/|ABT 1884||||
+ppl/0/6/e779f969a4a1ba5d64a287dd960.html|[Private]|[Private] /[Private]/|||||
+ppl/d/6/e5e47fa5d5f5f468905a1a4426d.html|[Private]|[Private] /[Private]/|||||
+ppl/d/c/e5e47fa43694c18f00fb0cd31cd.html|[Private]|[Private] /[Private]/|||||
+ppl/2/9/e5e47fa8414ff86e02e4d6f892.html|Böhm|Ruth /Böhm/|29 AUG 1920|Zabrze, woj. śląskie, Polska|||
+ppl/1/e/ecbb76fbbfd69f43fb393fbbce1.html|Depka|Andrzej /Depka/|ABT 1844||||
+ppl/5/e/e779f9695e91af67f92118024e5.html|[Private]|[Private] /[Private]/|||||
+ppl/6/0/e779f9697f1658757526491da06.html|[Private]|[Private] /[Private]/|||||
+ppl/a/7/e779f96980c2fc0147d95b7187a.html|[Private]|[Private] /[Private]/|||||
+ppl/d/8/e9ccf47ccb41361494d0420cc8d.html|Groszek|Małgorzata /Groszek/|||||
+ppl/3/2/e7bd4fbf60f181e331e0bf5b623.html|Zieliński|Joanna /Zieliński/|1862||||
+ppl/e/5/e5e47fa4913512103b6affefe5e.html|Michalska|Anna /Michalska/|||||
+ppl/2/6/e5e47fa5084742ed00cb26b1862.html|[Private]|[Private] /[Private]/|||||
+ppl/b/8/e779f9693aa26c0eb2ab684c58b.html|[Private]|[Private] /[Private]/|||||
+ppl/f/4/e5e47fa7aa134024de7b7c0ab4f.html|Rendschmidt|Marie /Rendschmidt/|||BEF 1884|Josefsdorf, gemainde Domb (Józefowiec, gmina Dąb), Katowice, woj. śląskie, Polska|
+ppl/d/e/f94a7c110127adf7ddcaf446aed.html|Dibik|Anna /Dibik/|1925||2000||
+ppl/a/4/e5e47fa6d7f2ed75506729e054a.html|[Private]|[Private] /[Private]/|||||
+ppl/4/c/e779f9695964b4c10b29e56d9c4.html|[Private]|[Private] /[Private]/|||||
+ppl/7/7/f94a7c1073f1dc209d834019a77.html|Frost|Muriel Veronica "Lida" /Frost/|1906|New York|30 OCT 1992|Suffolk, New York|
+ppl/d/f/e5e4936cc01721ed4482d72c2fd.html|[Private]|[Private] /[Private]/|||||
+ppl/1/9/f00d4e4ab9f778fd3355ebf1291.html|Wyrębski|Wojciech /Wyrębski/|||BEF 1809||
+ppl/d/3/e779f9697e5798a43d3ed57583d.html|[Private]|[Private] /[Private]/|||||
+ppl/e/5/e779f96965c3366db6809e39a5e.html|[Private]|[Private] /[Private]/|||||
+ppl/c/4/e5e47fa62903bd9d840c09e674c.html|[Private]|[Private] /[Private]/|||||
+ppl/1/9/e779f9690c228a16f3ac5f03b91.html|[Private]|[Private] /[Private]/|||||
+ppl/9/4/e5e47fa87844780a5895ab58049.html|[Private]|[Private] /[Private]/|||||
+ppl/8/8/e7a5cca27f7770f0c6b7d403988.html|Dittfeld|Rozalia /Dittfeld/|30 JUL 1884||||
+ppl/e/8/e779f96923b6e9d0bafe370958e.html|Kulik|Jan /Kulik/|16 APR 1898|Piasek Wielki, Polska|||
+ppl/c/9/e779f969a6b76694120dab529c.html|[Private]|[Private] /[Private]/|||||
+ppl/6/3/e779f9693e04b1b82bd3cab5636.html|[Private]|[Private] /[Private]/|||||
+ppl/1/5/e601ffff64c7ccc1cb2dcd50351.html|[Private]|[Private] /[Private]/|||||
+ppl/a/8/e8b822a597e5c5103dd89b898a.html|Wentland|Marianna /Wentland/|1859||AFT 1868||
+ppl/5/9/1052b0c6537474fc489e71499f95.html|Malharczyk|Marianna /Malharczyk/|14 JUL 1749|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/4/b/e603c61ceb113e38afd61b264b4.html|Suchanek|Julianna /Suchanek/|9 FEB 1903|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/3/4/e779f96992455235d3b9cf4bc43.html|Kałuża|Franciszka /Kałuża/|ABT 1840||||
+ppl/0/6/e5e47fa8130cb044bb97197760.html|Malharczyk|Louise Franzisca /Malharczyk/|24 OCT 1836|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/5/8/fb03dff929418bae4887bf9ef85.html|Durschlag|Anton /Durschlag/|16 JAN 1766|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/e/1/e60533dcd7848e54bc9217eff1e.html|[Private]|[Private] /[Private]/|||||
+ppl/d/9/105986c084592b98075b9625309d.html|Bösel|Josepha /Bösel/|ABT 1809|Neustadt in Oberschlesien, woj. opolskie, Polska|15 APR 1882|Racibórz, Polska|
+ppl/5/c/e6d5769d7c8147f4a0fcb0037c5.html|Wyrębska|Barbara /Wyrębska/|ABT 1806|Salamony, Czajków, ostrzeszowski, woj. wielkopolskie, Polska|25 APR 1835|Pustkowie Sibińskie, Polska|
+ppl/3/5/e9b1e8aeb6e363b1a34ba02e53.html|Fatyga|Magdalena /Fatyga/ de Pazis|19 MAY 1781|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/5/5/ea3144cf70838c619dd54a58955.html|[Private]|[Private] /[Private]/|||||
+ppl/5/f/e779f9697414ca27ce940286df5.html|[Private]|[Private] /[Private]/|||||
+ppl/1/7/e779f96995b73af25fdd12dbf71.html|Chudzicki|Józef /Chudzicki/|1870||||
+ppl/7/a/e9a03e6fefb599f907bb9d731a7.html|Woźniak|Agnieszka /Woźniak/|||||
+ppl/6/4/e5e47fa80cd7b5d96e49fd9e046.html|[Private]|[Private] /[Private]/|||||
+ppl/3/b/e5e4936c75237763caf8ec9a7b3.html|[Private]|[Private] /[Private]/|||||
+ppl/5/b/e5e47fa6bc875c647de70c9eb5.html|[Private]|[Private] /[Private]/|||||
+ppl/7/d/ea045ee20c7646f808d0c8c55d7.html|Stopiński|Grzegorz /Stopiński/|8 MAR 1793|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|AFT 27 OCT 1840||
+ppl/f/8/ea363d3e9f76180d04028404b8f.html|[Private]|[Private] /[Private]/|||||
+ppl/c/d/e8b856266016767986bb6498edc.html|Wentland|Hedvigis /Wentland/|1851||AFT 1868||
+ppl/5/b/100f3299526478076fc80f9674b5.html|Nagel|Joseph /Nagel/|27 FEB 1739|Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska|18 NOV 1792|Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska|
+ppl/7/9/f9d53043f877047ece7d2a65a97.html|[Private]|[Private] /[Private]/|||||
+ppl/c/f/e5e4936d64e50aa23272cf766fc.html|[Private]|[Private] /[Private]/|||||
+ppl/0/7/e779f96937d7ed43e28eaa18470.html|[Private]|[Private] /[Private]/|||||
+ppl/7/7/e779f969a1d185f9c69d49ca777.html|[Private]|[Private] /[Private]/|||||
+ppl/2/7/ea363e41eea6d10f4ad47b9ac72.html|[Private]|[Private] /[Private]/|||||
+ppl/b/1/f6e5c7048eb13264e7958a861b.html||Johanna //|||||
+ppl/b/d/10528e8f2a503cf6dfd8aaff6ddb.html|Driok|Tomasz /Driok/|||BEF 1763||
+ppl/5/3/f0254634bb25d996e8e74b8ed35.html|Kałuża|Agnieszka /Kałuża/|||||
+ppl/7/6/e5e4936c85f6b99121040ea967.html|[Private]|[Private] /[Private]/|||||
+ppl/4/1/f8a3777fd5ff1d4576db183314.html|Huńka|Bazyli /Huńka/|||||
+ppl/1/7/f8f05c717d1581936a758934b71.html|[Private]|[Private] /[Private]/|||||
+ppl/9/e/e5e47fa7260439070d56139dde9.html|[Private]|[Private] /[Private]/|||||
+ppl/c/0/e5e47fa557a2b8a6962e52050c.html|[Private]|[Private] /[Private]/|||||
+ppl/1/7/e7bd52760006043b98688f25171.html|Zieliński|Franz Xaver /Zieliński/|1869||||
+ppl/3/5/e5e47fa74cc8d39161eefdcd53.html|[Private]|[Private] /[Private]/|||||
+ppl/c/3/e5e47fa86bb235ce33633df4b3c.html|Buchalik|Louise /Buchalik/|||||
+ppl/6/6/e688f85b958ddbdd1ba4299866.html|Skowronski|Petronilla /Skowronski/|29 MAY 1821|Witkowice, Kaźmierz, szamotulski, woj. wielkopolskie, Polska|||
+ppl/d/c/f9e7d5536e37b0c0be84097d6cd.html|[Private]|[Private] /[Private]/|||||
+ppl/d/4/ee8ddc07cae5bf760fe937de54d.html|Banaś|Andrzej /Banaś/|ABT 1837|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|AFT 1887||
+ppl/1/0/100c1e17cf332b10f0718680e01.html|Hein|Estera /Hein/|||3 JUL 1741|Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska|
+ppl/1/b/e5e47fa6f8859b457b8a1d9e1b1.html|[Private]|[Private] /[Private]/|||||
+ppl/0/9/e5e4936d14512d0a7ec62d3ca90.html|[Private]|[Private] /[Private]/|||||
+ppl/c/5/e603c13af014576327a23ef25c.html|Fatyga|Marianna /Fatyga/|20 MAR 1875|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/4/2/e779f9693cc2651e49b3bd2d524.html|[Private]|[Private] /[Private]/|||||
+ppl/1/0/e67eec700114baabba42714ad01.html|[Private]|[Private] /[Private]/|||||
+ppl/a/5/e8df639329021118374fb47425a.html|Dudała|Antoni /Dudała/|15 JAN 1865|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/5/d/e5e47fa703674019abf93b0a0d5.html|[Private]|[Private] /[Private]/|||||
+ppl/f/1/e779f9698f8772419d9f960a71f.html|[Private]|[Private] /[Private]/|||||
+ppl/6/4/ea2476a8e2428b4c831efe0bc46.html|Rak|Jacek /Rak/|ABT 1747||30 OCT 1798|Rębów, Kije, pińczowski, woj. świętokrzyskie, Polska|
+ppl/3/b/ea0f67b1ca73cadf2f633afc3b3.html|Pachowicz|Jadwiga /Pachowicz/|||||
+ppl/7/f/e5e4936d37f5dc4a948852ac4f7.html|[Private]|[Private] /[Private]/|||||
+ppl/c/9/ef762f42074ba03d34554249c.html|Suchanek|Marcin /Suchanek/|ABT 1760||22 JAN 1814|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/9/e/e5e4936cf8e392b51ba29a69fe9.html|[Private]|[Private] /[Private]/|||||
+ppl/f/6/f94a7c10b2e48cd62eaf20bc66f.html|[Private]|[Private] /[Private]/|||||
+ppl/b/0/f9a4c4b7f7223bd2db44d2cf60b.html|Nagel|Johann /Nagel/|19 JUN 1766|Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/f/b/e5e47fa827b5ab259d051b32cbf.html|Solorz|Carl /Solorz/|1891||1892||
+ppl/1/e/e5e47fa79d82256b5f848df51e1.html|Gruschka|Franz /Gruschka/|11 NOV 1867|Ignatzdorf, Katowice, woj. śląskie, Polska|||
+ppl/8/7/ef62cca338c540d8f9ab705a578.html|Rak|Magdalena /Rak/||Borszowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|BEF 18 JAN 1830||
+ppl/b/c/e779f9693006f44862b01a06cb.html|[Private]|[Private] /[Private]/|||||
+ppl/5/4/e5e47fa6a877ca0cfcb0b134945.html|Schaeffer|Urszula /Schaeffer/|||||
+ppl/7/d/f02542862753d9ed4def693fbd7.html|Jakubczyk|Tomasz /Jakubczyk/|ABT 1751||AFT 1790||
+ppl/4/8/e779f9691f135c4496614f47684.html|[Private]|[Private] /[Private]/|||||
+ppl/4/5/f94a7c109a46a17de360959a254.html|Wandland|John /Wandland/|5 FEB 1934||6 FEB 1993|Cumberland, New Jersey|
+ppl/6/2/e8df602f90c7d353a84a425aa26.html|Podsiadło|Jan /Podsiadło/|14 MAY 1844|Borszowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/9/6/e779f969a3e2a6b09377077b669.html|[Private]|[Private] /[Private]/|||||
+ppl/4/9/e5e47fa4ac17fad8e0fbbfeb94.html|[Private]|[Private] /[Private]/|||||
+ppl/0/4/ef7622448e975f17a2c4170ce40.html|Cieśla|Franciszek /Cieśla/|ABT 1771||BEF 3 FEB 1841||
+ppl/d/1/10528fbd73a95bb592a386c9c31d.html|Malharczyk|Joseph /Malharczyk/|ABT 1685||3 MAY 1780|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|
+ppl/e/a/e9ad3084cdb794f2e71ffd2aeae.html|Fatyga|Marcin /Fatyga/|3 NOV 1772|Kliszów, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/9/f/e5e47fa7f0a4a7b8071b1c8eaf9.html|Solorz|Gertrude /Solorz/|1896||||
+ppl/e/7/ee94d4c4ffe2cf2e6c6d71df67e.html|Lanczek|Antonia /Lanczek/|4 NOV 1794|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/4/8/e6d52cb3c20699f9249af3b5484.html|Zieliński|Mateusz /Zieliński/|ABT 1828||BET 24 APR 1881 AND 7 JAN 1894||
+ppl/2/c/f8f05f2cc7a5553701d745e67c2.html|[Private]|[Private] /[Private]/|||||
+ppl/b/a/e779f9698016bfa8e155b4038ab.html|[Private]|[Private] /[Private]/|||||
+ppl/5/d/e5e4936ce9e2d60d19c1f9cefd5.html|[Private]|[Private] /[Private]/|||||
+ppl/2/1/e607cddef9e26ba2e4276728712.html|[Private]|[Private] /[Private]/|||||
+ppl/f/6/e5e47fa6c71afcf93453523b6f.html|[Private]|[Private] /[Private]/|||||
+ppl/d/6/f94a7c10aa435a7762bce39366d.html|[Private]|[Private] /[Private]/|||||
+ppl/7/9/e5e4936d57247c764129bb54697.html|Cygan|Mieczysław /Cygan/|||||
+ppl/4/c/f94a7c10867687ebfda55d341c4.html|Frost|Jakob /Frost/||Posen, Prussia, Germany|9 MAY 1942|New York City, Queens, New York, United States|
+ppl/5/1/f7bf12ba080105b107cad2dd515.html|Skowronek|Anna /Skowronek/|||||
+ppl/1/9/e60228a85f339c1157071b2ed91.html|Janotta|Anna /Janotta/|||||
+ppl/4/c/ef6fbf9990c4b721499455cb9c4.html|Suchanek|Michał /Suchanek/|28 SEP 1784|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|BET 18 MAY 1845 AND 16 SEP 1873||
+ppl/8/0/e5e4936ce2651122f387cd25c08.html|[Private]|[Private] /[Private]/|||||
+ppl/f/f/e779f9699048f013edb7a5cfff.html|[Private]|[Private] /[Private]/|||||
+ppl/1/8/e5e47fa87987048d4d533d93c81.html|[Private]|[Private] /[Private]/|||||
+ppl/0/9/e5e4936d00f6369c495b6c39d90.html|Suchanek|Katarzyna /Suchanek/|30 OCT 1904|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/e/5/f94a7c10c8b2d325d6f33b8185e.html|Cody|Richard Joseph /Cody/||Long Island City, New York|1992||
+ppl/9/7/e6d57c1f4e75e238ff39ed8679.html|Mielcarek|Jan /Mielcarek/|ABT 1807||BET 1840 AND 10 FEB 1862||
+ppl/7/e/e99055f418a153523d79aff45e7.html|Trzeciak|Katarzyna /Trzeciak/|ABT 1813|Rębów, Kije, pińczowski, woj. świętokrzyskie, Polska|BET 5 FEB 1872 AND 21 JAN 1905||
+ppl/5/5/e601f19ad5ba6fa9fdbae5bf55.html|Durschlag|Antonie /Durschlag/|||||
+ppl/a/c/e779f9691fe6172f5987c0cb8ca.html|[Private]|[Private] /[Private]/|||||
+ppl/2/c/e779f9694cd17c040a0d0942dc2.html|Chudzicki|Piotr /Chudzicki/|22 JAN 1914|Zagorzany, Polska|||
+ppl/d/b/e5e47fa6060283119fff9258bbd.html|[Private]|[Private] /[Private]/|||||
+ppl/2/8/e779f9691bf1a78c03234d74382.html|[Private]|[Private] /[Private]/|||||
+ppl/6/0/e5e47fa52b43c321984f3691d06.html|[Private]|[Private] /[Private]/|||||
+ppl/4/d/e779f96964560e7a6e8214277d4.html|[Private]|[Private] /[Private]/|||||
+ppl/c/a/e5e4936ce9412ac910508cd9aac.html|[Private]|[Private] /[Private]/|||||
+ppl/8/d/e5e47fa6d4d770824f32be949d8.html|[Private]|[Private] /[Private]/|||||
+ppl/1/0/e5e47fa5a8f317e19f43dfd1001.html|Durschlag|Krystyna /Durschlag/|22 JUL 1864|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/0/b/e5e47fa4bc6784efd378c138fb0.html|Mirecki|Grzegorz /Mirecki/|||||
+ppl/6/7/e6dbe9d7e796945118ec5f3d676.html|Sibiński|Walenty /Sibiński/|21 FEB 1780|Giżyce, Grabów nad Prosną, ostrzeszowski, woj. wielkopolskie, Polska|||
+ppl/0/9/e779f9691084c816cfcacd81a90.html|Kopeć|Zygmunt /Kopeć/|||||
+ppl/b/c/f01a128809a7a4b0e65af9c01cb.html|Stępień|Regina /Stępień/|ABT 1807|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/c/8/e5e4936d6124f4e45d9ad3d2b8c.html|Podsiadło|Mieczysław /Podsiadło/|ABT MAY 1919||12 NOV 1920|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|
+ppl/9/6/e819ef357fe4c23d48ac3f8c969.html|Krzanowski|Johann /Krzanowski/|||||
+ppl/2/7/f3c2b1e034355a8c4231f83872.html|Kałuża|Paweł /Kałuża/|||2 FEB 1849|Pustkowie Pipie, Polska|
+ppl/6/2/e8651a2abfc1e08be1aa5b36326.html|Krzanowski|Philipp Johann /Krzanowski/|26 APR 1825|Ignatzdorf, Katowice, woj. śląskie, Polska|||
+ppl/1/e/f9040c3554dc4bc94d9b0390e1.html||Katarzyna //|||||
+ppl/e/3/f0e802bec487ee202763e2fff3e.html|Czech|Józefa /Czech/|9 OCT 1934||19 MAR 2003||
+ppl/b/9/ef62cbfd83d754ce327684acf9b.html|Banaś|Tomasz /Banaś/||Rębów, Kije, pińczowski, woj. świętokrzyskie, Polska|BET 13 NOV 1823 AND 18 JAN 1830||
+ppl/1/0/e5e47fa4fdb4026f613a6b19401.html|[Private]|[Private] /[Private]/|||||
+ppl/c/2/e83651ac6b58225cd2ef1dad2c.html|Pirożek|Margaretha /Pirożek/|ABT 1842|Bielszowice, Ruda Śląska, woj. śląskie, Polska|30 SEP 1895|Bykowina, Ruda Śląska, woj. śląskie, Polska|
+ppl/9/d/10569f5358b31b80778254644cd9.html|Rudolf|Wilhelm /Rudolf/|||||
+ppl/d/8/e6ec59d44913e7f455bad63018d.html|Sibiński vel Niedźwiedzki|Jan /Sibiński vel Niedźwiedzki/|ABT 1763||BET 1824 AND 1842||
+ppl/f/b/e5e47fa7fdc31d13479feb59fbf.html|Chruszcz|Polde (od Leopolde?) /Chruszcz/ Tante|||||
+ppl/d/4/e779f96957d1698d7975807854d.html|[Private]|[Private] /[Private]/|||||
+ppl/b/5/e8abc902be5164a7cdffeee45b.html|Krzanowski|Johanna /Krzanowski/|28 MAY 1830|Ignatzdorf, Katowice, woj. śląskie, Polska|||
+ppl/b/2/e5e4936d2b73c0b57f56e6182b.html|[Private]|[Private] /[Private]/|||||
+ppl/b/f/104fe093f2e09d64b964b2fb6fb.html|Moczygemba|Erdmann /Moczygemba/|12 JUN 1867|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/9/6/f016c6cb3ec56eeaabbe0cd1969.html|Suchanek|Paweł /Suchanek/|23 JAN 1781|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/1/d/e779f9697fa50b1f365bd7d41d1.html|[Private]|[Private] /[Private]/|||||
+ppl/8/b/e779f9693436647957670d289b8.html|[Private]|[Private] /[Private]/|||||
+ppl/b/c/e5e4936c1096e5498847d4789cb.html|[Private]|[Private] /[Private]/|||||
+ppl/8/c/f94a7c10efc275cd9152155d0c8.html|Grich|Eugenia /Grich/|1922||25 FEB 1941|New York City, Queens, New York, United States|
+ppl/2/f/e9bd118425d3100f93a85ea7cf2.html|Zurek|Stanisław /Zurek/|||||
+ppl/e/4/fb03e09c186b4c4cf0849fd24e.html|Damczykin|Josepha /Damczykin/|ABT 1768||||
+ppl/0/5/e779f96925d19a6834ea1ed9b50.html|[Private]|[Private] /[Private]/|||||
+ppl/3/6/1055cfb82e801bd3903000dc1363.html|Parusel|Andreas /Parusel/|28 NOV 1789|Miejsce Kłodnickie, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/2/c/f9a4c56887f7e7a8f1b4a4f2fc2.html|Parusel|Beata /Parusel/|25 DEC 1769|Blechhammer, Kreis Cosel, Kędzierzyn-Koźle, woj. opolskie, Polska|||
+ppl/6/4/e779f96999749bb6fed72726946.html|[Private]|[Private] /[Private]/|||||
+ppl/c/9/e6021aa33cb767142a589a6f79c.html|Solorz|Urszula /Solorz/|||||
+ppl/9/e/e68a9485d922cc0daaa949879e9.html|Wąchowianka|Marianna /Wąchowianka/|1797|Witkowice, Kaźmierz, szamotulski, woj. wielkopolskie, Polska|||
+ppl/4/0/1052b06a62af55cd408bf4402504.html|Malharczyk|Jadwiga /Malharczyk/|13 OCT 1757|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/4/3/e95ca2011b51aff09c2be232134.html|Suchanek|Waleria /Suchanek/|4 JUN 1866|Wierzbica, Kije, pińczowski, woj. świętokrzyskie, Polska|||
+ppl/e/d/f8d55e9f0c16612c51d426558de.html|Thomaschny|Paulus /Thomaschny/|||||
+ppl/b/7/e779f96964c32ed83e5c49a807b.html|Sławik|Józef /Sławik/|17 MAR 1897|Czukiew, rejon samborski, obwód lwowski, Ukraina|||
+ppl/4/f/e5e47fa7faa15261e189d5bc9f4.html|Moczygemba|Anton lub Alfred lub Alois lub Alfons /Moczygemba/|||||
+ppl/f/2/e5e4936d48276b10a1b8680cc2f.html|Sibińska|Helena /Sibińska/|||||
+ppl/5/0/e601f2908ff6ba5190c7a4a4805.html|Durschlag|Carl /Durschlag/|||||
+ppl/b/4/e6890164e6627654be5b44ff04b.html|Sklepik|Walenty /Sklepik/|||23 APR 1903|Oborniki, pow. obornicki, woj. wielkopolskie, Polska|
+ppl/f/9/ee94dbc5ab4718bef82c8b0919f.html|Thomaschny|Anton /Thomaschny/|11 JUN 1778|Rybnik, rybnicki, woj. śląskie, Polska|13 JUL 1825|Rybnik, rybnicki, woj. śląskie, Polska|
+ppl/b/f/e5e47fa5e8a29d24879deb0eafb.html|Poloczek|Aniela /Poloczek/|5 NOV 1903|Chropaczów, Świętochłowice, Polska|||
+ppl/4/e/e5e47fa426f627441c2715acce4.html|[Private]|[Private] /[Private]/|||||
+ppl/0/4/fbeb3a7288c15b22ab26b956440.html|Bandurowska|Franciszka /Bandurowska/|||||
+ppl/9/4/e5e47fa7924662596201d762949.html|[Private]|[Private] /[Private]/|||||
+ppl/f/4/fbdec7b8acecb7c4ad5de36e4f.html|[Private]|[Private] /[Private]/|||||
+ppl/f/0/e5e4936d662545148efe82da20f.html|[Private]|[Private] /[Private]/|||||
+ppl/f/4/f8d55eeef24677c641cebad2a4f.html||Dorothaea //|||||
+ppl/3/a/100c1f103d2f11687a57bcf683a3.html|Nagel|Jacob /Nagel/|ABT 1702||8 MAR 1752|Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska|
+ppl/b/6/e5e47fa59d06cf7f4444fd6216b.html|Polloczek|Johann /Polloczek/|25 JUL 1873|Wirek, Ruda Śląska, woj. śląskie, Polska|BET 1906 AND 1934||
+ppl/5/9/e5e47fa66bd4a9012c3628d0e95.html|[Private]|[Private] /[Private]/|||||
+ppl/5/5/e78d60b93ff31f04d30b9083a55.html|Rudner|Karl /Rudner/|||||
+ppl/8/c/e5e4936cf846a804e91a6f349c8.html|[Private]|[Private] /[Private]/|||||
+ppl/5/7/e5e4936d6ee210e2e0a14084975.html|Huńka|Mieczysław /Huńka/|6 SEP 1896|Lwów, Ukraina|5 FEB 1951|Bytom, Polska|
+ppl/6/7/e6d5759d06c60f576d6ba830d76.html|Sibiński|Jan /Sibiński/|ABT 1802|Kolonia Sibińskie, Polska|BEF 10 FEB 1862||
+ppl/1/b/e5e47fa602438b0446dde73d6b1.html|[Private]|[Private] /[Private]/|||||
+ppl/f/0/e5e47fa7cd0621b7ecc8805360f.html|Szweda|Marianna /Szweda/|||||
+ppl/1/8/e601f35a40d207edc15a3015e81.html|Durschlag|Paul-Johann /Durschlag/|||||
+ppl/d/4/e902a4b70c5513b7654b7f3ee4d.html|Huńka|Jan /Huńka/|11 APR 1871|Polana, obwód lwowski, Ukraina|1938|Zimna Woda, obwód lwowski, Ukraina|
+ppl/d/a/ecb844189666d6bfd4cc73dcad.html|Skomska|Franciszka /Skomska/|||BEF 22 NOV 1863||
+ppl/e/8/fb070fbd6954192d6e64db8708e.html|Durschlag|Anton /Durschlag/|ABT 1733|Rybnik, rybnicki, woj. śląskie, Polska|||
+ppl/4/6/f3cfca4559356268d9936630a64.html|Kątkowska|Monika /Kątkowska/|1804||||
+ppl/0/c/f94a7c111b965da7d2e7ac5ccc0.html|Posak|John /Posak/|1892||||
+ppl/9/d/105a07b154086216e69ce30803d9.html|Schulz|Friderich /Schulz/|||||
+ppl/5/3/fbe1feef5bc24d1c1814d640d35.html|[Private]|[Private] /[Private]/|||||
+ppl/c/2/e5e47fa71fc30c2a276d872172c.html|[Private]|[Private] /[Private]/|||||
+ppl/b/1/1052b1599b812a63fa60e7aa131b.html|Malharczyk|Marianna /Malharczyk/|9 SEP 1810|Pawłów, Pietrowice Wielkie, raciborski, woj. śląskie, Polska|||
+ppl/6/7/e5e47fa791018732fd4de9a3276.html|[Private]|[Private] /[Private]/|||||
+ppl/3/6/e5e47fa516a2b38b16e34f0b563.html|Kolorz|Piotr Krzysztof /Kolorz/|||||
+ppl/f/3/e5e47fa7eec701dd1bba3e13f.html|[Private]|[Private] /[Private]/|||||
+ppl/6/c/e7a5a478f4858c4bf7d7e3d21c6.html|Fatyga|Anastazja /Fatyga/|23 DEC 1877|Motkowice, gmina Imielno, jędrzejowski, woj. świętokrzyskie, Polska|||
+ppl/b/8/e5e47fa57963e963fce16da268b.html|[Private]|[Private] /[Private]/|||||
+ppl/6/7/e5e47fa4c0c3e360399e6c5e576.html|[Private]|[Private] /[Private]/|||||
+ppl/9/3/e6023052f192237001069e83c39.html|Piecha|Zyta /Piecha/|||||
+ppl/c/c/e5e47fa65eb1d9a627436839dcc.html|[Private]|[Private] /[Private]/|||||
+ppl/5/1/e5e47fa73834db6db00a1929b15.html|[Private]|[Private] /[Private]/|||||
