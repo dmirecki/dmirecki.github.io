@@ -2,11 +2,11 @@
 1 SOUR Gramps
 2 VERS 6.0.6
 2 NAME Gramps
-1 DATE 30 DEC 2026
-2 TIME 15:38:50
+1 DATE 1 JAN 2027
+2 TIME 12:30:01
 1 SUBM @SUBM@
 1 FILE tree.ged
-1 COPR Copyright (c) 2026 Damian Mirecki.
+1 COPR Copyright (c) 2027 Damian Mirecki.
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -87,7 +87,14 @@
 2 DATE FROM MAR 1917 TO 1918
 1 OCCU Kierownik tartaku w firmie Zygmunt i Richter
 2 DATE FROM 1918 TO 1922
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
+1 OCCU kupiec
+2 DATE 12 MAR 1927
+2 PLAC Rybnik, woj. śląskie, Polska
+2 SOUR @S0647@
+3 PAGE Schulz Emilie - akt zgonu; rok 1927, Rybnik, akt nr 78
+3 DATA
+4 DATE 12 MAR 1927
 1 FAMC @F0030@
 2 PEDI birth
 1 FAMS @F0003@
@@ -103,9 +110,23 @@
 2 DATA
 3 DATE EST 1941
 1 SOUR @S0250@
+1 SOUR @S0647@
+2 PAGE Schulz Emilie - akt zgonu; rok 1927, Rybnik, akt nr 78
+2 DATA
+3 DATE 12 MAR 1927
+1 RESI
+2 DATE 11 MAR 1927
+2 ADDR Hallera 11
+3 CONT Rybnik
+3 ADR1 Hallera 11
+3 CITY Rybnik
+2 SOUR @S0647@
+3 PAGE Schulz Emilie - akt zgonu; rok 1927, Rybnik, akt nr 78
+3 DATA
+4 DATE 12 MAR 1927
 1 CHAN
-2 DATE 20 MAY 2024
-3 TIME 21:22:56
+2 DATE 1 JAN 2027
+3 TIME 11:01:25
 0 @I0008@ INDI
 1 NAME Luiza Klara /Solorz/
 2 TYPE birth
@@ -121,7 +142,7 @@
 1 SEX F
 1 BIRT
 2 DATE 7 MAR 1905
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0014@
 1 IDNO Nr dowodu: BC 386734
 2 SOUR @S0177@
@@ -1174,7 +1195,7 @@
 1 SEX F
 1 BIRT
 2 DATE 22 JUL 1864
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0194@
 3 PAGE Pełny odpis aktu chrztu Durschlag Krystyny; str. 168; nr 311
 1 FAMC @F500063@
@@ -1197,7 +1218,7 @@
 1 SEX M
 1 BIRT
 2 DATE 20 DEC 1860
-2 PLAC Paruszowiec, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Paruszowiec, Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 3 MAP
 4 LATI N50.099875
 4 LONG E18.569825
@@ -1263,7 +1284,7 @@
 1 SEX F
 1 BIRT
 2 DATE 18 SEP 1864
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 1 FAMC @F500059@
 2 PEDI birth
 1 FAMS @F0030@
@@ -2921,7 +2942,7 @@
 1 SEX M
 1 BIRT
 2 DATE 12 MAR 1796
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice, Królestwo Prus
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -2973,7 +2994,7 @@
 1 SEX F
 1 BIRT
 2 DATE ABT FEB 1795
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice, Królestwo Prus
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -9001,22 +9022,28 @@
 2 DATE 7 NOV 2024
 3 TIME 21:54:37
 0 @I0474@ INDI
-1 NAME [Private] /[Private]/
+1 NAME Józef /Sławik/
 2 TYPE birth
-2 GIVN [Private]
-2 SURN [Private]
+2 GIVN Józef
+2 SURN Sławik
 1 SEX M
 1 FAMS @F0264@
+1 SOUR @S0001@
+2 PAGE Dzieci Januszkiewicz Maria, Sławik Kazimierz - indeks aktów urodzeń
 1 CHAN
 2 DATE 7 NOV 2024
 3 TIME 21:51:10
 0 @I0475@ INDI
-1 NAME [Private] /[Private]/
+1 NAME Filip /Januszkiewicz/
 2 TYPE birth
-2 GIVN [Private]
-2 SURN [Private]
+2 GIVN Filip
+2 SURN Januszkiewicz
 1 SEX M
 1 FAMS @F0265@
+1 SOUR @S0001@
+2 PAGE Sławik Agnieszka, Wac Józef - indeks aktu małżeństwa
+1 SOUR @S0001@
+2 PAGE Dzieci Januszkiewicz Maria, Sławik Kazimierz - indeks aktów urodzeń
 1 CHAN
 2 DATE 7 NOV 2024
 3 TIME 21:52:34
@@ -9358,7 +9385,7 @@
 1 SEX M
 1 BIRT
 2 DATE 11 JUN 1798
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0200@
 3 DATA
 4 DATE 14 DEC 2021
@@ -9391,7 +9418,7 @@
 1 SEX F
 1 BIRT
 2 DATE 4 NOV 1794
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0200@
 3 DATA
 4 DATE 14 DEC 2021
@@ -9462,7 +9489,7 @@
 1 SEX F
 1 BIRT
 2 DATE 21 MAR 1814
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0200@
 3 DATA
 4 DATE 14 DEC 2021
@@ -9492,7 +9519,7 @@
 1 SEX M
 1 BIRT
 2 DATE 11 JUN 1778
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0214@
 3 PAGE Wersja z dnia 2022-02-24
 3 DATA
@@ -9503,7 +9530,7 @@
 4 DATE 2 OCT 2023
 1 DEAT
 2 DATE 13 JUL 1825
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0200@
 3 DATA
 4 DATE 14 DEC 2021
@@ -10963,7 +10990,7 @@
 1 SEX M
 1 BIRT
 2 DATE 28 APR 1749
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0214@
 3 PAGE Wersja z dnia 2023-10-02
 3 DATA
@@ -10974,7 +11001,7 @@
 4 DATE 24 FEB 2022
 1 DEAT
 2 DATE 12 SEP 1825
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0214@
 3 PAGE Wersja z dnia 2023-10-02
 3 DATA
@@ -13177,7 +13204,7 @@
 1 SEX M
 1 BIRT
 2 DATE 19 JUN 1766
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice, Królestwo Prus
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -13191,7 +13218,7 @@
 3 PAGE Nagel Johann - akt chrztu; rok 1766; wgląd do mikrofilmu w AD Opole, dostęp dnia 2025-11-04
 1 CHR
 2 DATE 20 JUN 1766
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice, Królestwo Prus
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -13358,7 +13385,7 @@
 1 SEX M
 1 BIRT
 2 DATE 16 JAN 1766
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0610@
 3 DATA
 4 DATE 26 AUG 2024
@@ -13410,7 +13437,7 @@
 1 SEX M
 1 BIRT
 2 DATE 14 OCT 1752
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0610@
 3 DATA
 4 DATE 26 AUG 2024
@@ -13437,13 +13464,13 @@
 1 SEX F
 1 BIRT
 2 DATE 31 MAR 1756
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0610@
 3 DATA
 4 DATE 26 AUG 2024
 1 DEAT
 2 DATE 12 NOV 1811
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0610@
 3 DATA
 4 DATE 26 AUG 2024
@@ -13542,7 +13569,7 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1733
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik
 2 SOUR @S0612@
 3 DATA
 4 DATE 26 AUG 2024
@@ -13563,7 +13590,7 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1738
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik
 2 SOUR @S0612@
 3 DATA
 4 DATE 26 AUG 2024
@@ -13851,22 +13878,26 @@
 2 DATE 7 NOV 2024
 3 TIME 21:49:51
 0 @I0671@ INDI
-1 NAME [Private] /[Private]/
+1 NAME Maria /Burda/
 2 TYPE birth
-2 GIVN [Private]
-2 SURN [Private]
+2 GIVN Maria
+2 SURN Burda
 1 SEX F
 1 FAMS @F0264@
+1 SOUR @S0001@
+2 PAGE Dzieci Januszkiewicz Maria, Sławik Kazimierz - indeks aktów urodzeń
 1 CHAN
 2 DATE 7 NOV 2024
 3 TIME 21:52:06
 0 @I0672@ INDI
-1 NAME [Private] /[Private]/
+1 NAME Wiktoria /Snopek/
 2 TYPE birth
-2 GIVN [Private]
-2 SURN [Private]
+2 GIVN Wiktoria
+2 SURN Snopek
 1 SEX F
 1 FAMS @F0265@
+1 SOUR @S0001@
+2 PAGE Dzieci Januszkiewicz Maria, Sławik Kazimierz - indeks aktów urodzeń
 1 CHAN
 2 DATE 7 NOV 2024
 3 TIME 21:54:37
@@ -13915,7 +13946,7 @@
 1 SEX F
 1 DEAT
 2 DATE 3 JUL 1741
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -13948,7 +13979,7 @@
 3 PAGE Nagel Jacob - akt zgonu; rok 1752; odczytane z mikrofilmu w AD Opole, dostęp 2025-11-04
 1 DEAT
 2 DATE 8 MAR 1752
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice, Królestwo Prus
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -13982,7 +14013,7 @@
 1 SEX M
 1 DEAT
 2 DATE 20 FEB 1739
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -14006,7 +14037,7 @@
 1 SEX M
 1 BIRT
 2 DATE 27 FEB 1739
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -14014,7 +14045,7 @@
 3 PAGE Nagel Joseph - akt chrztu; rok 1739; wgląd do mikrofilmu w AD Opole, dostęp dnia 2025-11-04
 1 DEAT
 2 DATE 18 NOV 1792
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice, Królestwo Prus
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -14190,7 +14221,7 @@
 3 PAGE Parusel Eva - akt chrztu; rok 1767; wgląd do mikrofilmu w AD Opole, dostęp dnia 2025-11-04
 1 CHR
 2 DATE 23 DEC 1767
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice, Królestwo Prus
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -15309,12 +15340,12 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1809
-2 PLAC Neustadt in Oberschlesien, woj. opolskie, Polska
+2 PLAC Neustadt in Oberschlesien, rejencja wrocławska, Królestwo Prus
 2 SOUR @S0645@
 3 PAGE Scholz Friedrich, Besler Josepha - akt ślubu; rok 1831, str. 139–140, wpis nr 8
 1 DEAT
 2 DATE 15 APR 1882
-2 PLAC Racibórz, Polska
+2 PLAC Racibórz, rejencja opolska, prowincja śląska, Królestwo Prus
 1 FAMC @F0388@
 2 PEDI birth
 1 FAMS @F0135@
@@ -15345,8 +15376,8 @@
 1 SOUR @S0645@
 2 PAGE Scholz Friedrich, Besler Josepha - akt ślubu; rok 1831, str. 139–140, wpis nr 8
 1 CHAN
-2 DATE 29 DEC 2026
-3 TIME 20:55:55
+2 DATE 30 DEC 2026
+3 TIME 23:28:57
 0 @I0736@ INDI
 1 NAME Friderich /Schulz/
 2 TYPE birth
@@ -15411,8 +15442,20 @@
 1 SEX M
 1 FAMS @F0391@
 1 CHAN
-2 DATE 29 DEC 2026
-3 TIME 20:54:15
+2 DATE 30 DEC 2026
+3 TIME 23:28:57
+0 @I0741@ INDI
+1 NAME Rosina /Sander/
+2 TYPE birth
+2 GIVN Rosina
+2 SURN Sander
+1 SEX F
+1 DEAT
+2 DATE 30 JUL 1797
+1 FAMS @F0392@
+1 CHAN
+2 DATE 30 DEC 2026
+3 TIME 23:28:57
 0 @I500004@ INDI
 1 NAME [Private] /[Private]/
 2 TYPE birth
@@ -17475,7 +17518,7 @@
 1 SEX M
 1 BIRT
 2 DATE 11 JUN 1833
-2 PLAC Smolna, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Smolna, Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0074@
 2 SOUR @S0232@
 1 FACT szewc (schuhmachermeister)
@@ -17511,11 +17554,27 @@
 3 QUAY 3
 2 SOUR @S0646@
 3 PAGE Scholz Emilie Henriette - akt chrztu; rok 1836, str. 41, wpis nr 16
+2 SOUR @S0647@
+3 PAGE Schulz Emilie - akt zgonu; rok 1927, Rybnik, akt nr 78
+3 DATA
+4 DATE 12 MAR 1927
+1 DEAT
+2 TYPE Godzina zgonu: 18:00
+2 DATE 11 MAR 1927
+2 PLAC Rybnik, woj. śląskie, Polska
+2 SOUR @S0647@
+3 PAGE Schulz Emilie - akt zgonu; rok 1927, Rybnik, akt nr 78
+3 DATA
+4 DATE 12 MAR 1927
 1 FACT ewangelickie
 2 TYPE Wyznanie
 2 SOUR @S0074@
 2 SOUR @S0646@
 3 PAGE Scholz Emilie Henriette - akt chrztu; rok 1836, str. 41, wpis nr 16
+2 SOUR @S0647@
+3 PAGE Schulz Emilie - akt zgonu; rok 1927, Rybnik, akt nr 78
+3 DATA
+4 DATE 12 MAR 1927
 1 FAMC @F0135@
 2 PEDI birth
 1 FAMS @F500059@
@@ -17524,9 +17583,23 @@
 2 QUAY 3
 1 SOUR @S0646@
 2 PAGE Scholz Emilie Henriette - akt chrztu; rok 1836, str. 41, wpis nr 16
+1 SOUR @S0647@
+2 PAGE Schulz Emilie - akt zgonu; rok 1927, Rybnik, akt nr 78
+2 DATA
+3 DATE 12 MAR 1927
+1 RESI
+2 DATE 11 MAR 1927
+2 ADDR Hallera 11
+3 CONT Rybnik
+3 ADR1 Hallera 11
+3 CITY Rybnik
+2 SOUR @S0647@
+3 PAGE Schulz Emilie - akt zgonu; rok 1927, Rybnik, akt nr 78
+3 DATA
+4 DATE 12 MAR 1927
 1 CHAN
-2 DATE 23 DEC 2026
-3 TIME 20:47:24
+2 DATE 1 JAN 2027
+3 TIME 12:16:42
 0 @I500166@ INDI
 1 NAME [Private] /[Private]/
 2 TYPE birth
@@ -17747,7 +17820,7 @@
 1 SEX M
 1 BIRT
 2 DATE 25 AUG 1832
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0200@
 3 DATA
 4 DATE 14 DEC 2021
@@ -17776,7 +17849,7 @@
 1 SEX F
 1 BIRT
 2 DATE 24 OCT 1836
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0200@
 3 DATA
 4 DATE 14 DEC 2021
@@ -18186,10 +18259,16 @@
 2 DATE 2 FEB 2020
 3 TIME 23:54:51
 0 @I500209@ INDI
-1 NAME [Private] /[Private]/
+1 NAME Stefanie /Schmidt/
 2 TYPE birth
-2 GIVN [Private]
-2 SURN [Private]
+2 GIVN Stefanie
+2 SURN Schmidt
+2 _RUFNAME Steffi
+1 NAME Stefanie /Pietsch/ Steffi
+2 TYPE married
+2 GIVN Stefanie
+2 SURN Pietsch
+2 NSFX Steffi
 1 SEX F
 1 FAMC @F500070@
 2 PEDI birth
@@ -19161,7 +19240,7 @@
 1 WIFE @I0016@
 1 MARR
 2 DATE 26 JUN 1962
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, woj. katowickie, Polska
 1 CHIL @I0022@
 1 CHAN
 2 DATE 6 APR 2024
@@ -19378,7 +19457,7 @@
 1 WIFE @I0070@
 1 MARR
 2 DATE 5 SEP 1887
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S500008@
 3 QUAY 0
 1 CHIL @I500188@
@@ -19402,7 +19481,7 @@
 1 WIFE @I0073@
 1 MARR
 2 DATE 13 MAY 1889
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 1 CHIL @I0007@
 1 CHIL @I500171@
 1 CHIL @I500172@
@@ -19775,7 +19854,7 @@
 2 WIFE
 3 AGE 24
 2 DATE 25 JAN 1820
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice, powiat kozielski, rejencja opolska, prowincja śląska, Królestwo Prus
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -19967,7 +20046,7 @@
 1 WIFE @I0734@
 1 MARR
 2 DATE 24 JUL 1831
-2 PLAC Parafia św. Michała Archanioła, Neustadt in Oberschlesien, woj. opolskie, Polska
+2 PLAC Parafia św. Michała Archanioła, Neustadt in Oberschlesien, rejencja opolska, prowincja śląska, Królestwo Prus
 1 CHIL @I500165@
 1 CHIL @I0365@
 1 CHIL @I0367@
@@ -21031,7 +21110,7 @@
 1 WIFE @I0494@
 1 MARR
 2 DATE 21 JAN 1817
-2 PLAC Kościół pw. MB Bolesnej, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół pw. MB Bolesnej, Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0200@
 3 DATA
 4 DATE 14 DEC 2021
@@ -21044,7 +21123,7 @@
 1 WIFE @I0496@
 1 MARR
 2 DATE 2 NOV 1835
-2 PLAC Kościół pw. MB Bolesnej, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół pw. MB Bolesnej, Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0200@
 3 DATA
 4 DATE 14 DEC 2021
@@ -21058,7 +21137,7 @@
 1 MARR
 2 TYPE on - kawaler, ona - panna
 2 DATE 11 SEP 1804
-2 PLAC Kościół pw. MB Bolesnej, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół pw. MB Bolesnej, Rybnik, Królestwo Prus
 2 SOUR @S0214@
 3 PAGE Wersja z dnia 2022-02-24
 3 DATA
@@ -21279,7 +21358,7 @@
 1 WIFE @I0531@
 1 MARR
 2 DATE 6 AUG 1820
-2 PLAC Kościół pw. MB Bolesnej, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół pw. MB Bolesnej, Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0232@
 1 CHIL @I500164@
 1 CHAN
@@ -21728,7 +21807,7 @@
 1 WIFE @I0643@
 1 MARR
 2 DATE 30 JAN 1787
-2 PLAC Kościół pw. MB Bolesnej, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół pw. MB Bolesnej, Rybnik, Królestwo Prus
 2 SOUR @S0610@
 3 DATA
 4 DATE 26 AUG 2024
@@ -21741,7 +21820,7 @@
 1 WIFE @I0645@
 1 MARR
 2 DATE 17 OCT 1775
-2 PLAC Kościół pw. MB Bolesnej, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół pw. MB Bolesnej, Rybnik, Królestwo Prus
 2 SOUR @S0610@
 3 DATA
 4 DATE 26 AUG 2024
@@ -21754,7 +21833,7 @@
 1 WIFE @I0646@
 1 MARR
 2 DATE 12 JAN 1813
-2 PLAC Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Rybnik, Królestwo Prus
 2 SOUR @S0610@
 3 DATA
 4 DATE 26 AUG 2024
@@ -21774,7 +21853,7 @@
 1 MARR
 2 TYPE On: kawaler, Ona: panna
 2 DATE 3 MAY 1752
-2 PLAC Kościół pw. MB Bolesnej, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół pw. MB Bolesnej, Rybnik, Królestwo Prus
 2 SOUR @S0611@
 3 DATA
 4 DATE 26 AUG 2024
@@ -21788,7 +21867,7 @@
 1 MARR
 2 TYPE On: 24 lata, kawaler; Ona: 19 lat panna
 2 DATE 2 FEB 1757
-2 PLAC Kościół pw. MB Bolesnej, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół pw. MB Bolesnej, Rybnik, Królestwo Prus
 2 SOUR @S0612@
 3 DATA
 4 DATE 26 AUG 2024
@@ -21881,7 +21960,7 @@
 1 WIFE @I0676@
 1 MARR
 2 DATE 23 JAN 1738
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -21921,7 +22000,7 @@
 1 WIFE @I0683@
 1 MARR
 2 DATE 9 FEB 1767
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice, Królestwo Prus
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -21943,7 +22022,7 @@
 1 MARR
 2 TYPE On: wdowiec, ona: panna
 2 DATE 27 OCT 1743
-2 PLAC Schlawentziz, Kędzierzyn-Koźle, woj. opolskie, Polska
+2 PLAC Sławięcice
 3 MAP
 4 LATI N50.379979
 4 LONG E18.316259
@@ -22191,7 +22270,7 @@
 1 MARR
 2 TYPE on - wdowiec
 2 DATE 8 OCT 1798
-2 PLAC Neustadt in Oberschlesien, woj. opolskie, Polska
+2 PLAC Neustadt in Oberschlesien, kamera wrocławska, Królestwo Prus
 1 CHIL @I0734@
 1 CHAN
 2 DATE 29 DEC 2026
@@ -22213,15 +22292,18 @@
 1 HUSB @I0740@
 1 CHIL @I0735@
 1 CHAN
-2 DATE 29 DEC 2026
-3 TIME 20:54:15
+2 DATE 31 DEC 2026
+3 TIME 09:04:29
 0 @F0392@ FAM
 1 HUSB @I0735@
+1 WIFE @I0741@
 1 MARR
+2 TYPE on - kawaler, ona - panna
 2 DATE 21 JAN 1793
+2 PLAC Neustadt in Oberschlesien, kamera wrocławska, Królestwo Prus
 1 CHAN
-2 DATE 29 DEC 2026
-3 TIME 20:55:55
+2 DATE 30 DEC 2026
+3 TIME 22:18:14
 0 @F500004@ FAM
 1 HUSB @I500013@
 1 WIFE @I500012@
@@ -22814,7 +22896,7 @@
 1 WIFE @I500165@
 1 MARR
 2 DATE 12 AUG 1860
-2 PLAC Kościół Ewangelicko-Augsburski, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół Ewangelicko-Augsburski, Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 3 MAP
 4 LATI N50.09151
 4 LONG E18.54207
@@ -22862,7 +22944,7 @@
 1 WIFE @I500182@
 1 MARR
 2 DATE 11 OCT 1857
-2 PLAC Kościół pw. MB Bolesnej, Rybnik, rybnicki, woj. śląskie, Polska
+2 PLAC Kościół pw. MB Bolesnej, Rybnik, rejencja opolska, prowincja śląska, Królestwo Prus
 2 SOUR @S0200@
 3 DATA
 4 DATE 14 DEC 2021
@@ -28306,6 +28388,15 @@
 1 CHAN
 2 DATE 23 DEC 2026
 3 TIME 20:39:16
+0 @S0647@ SOUR
+1 TITL Księga zgonów USC Rybnik 1927
+1 AUTH Urząd Stanu Cywilnego w Rybniku
+1 PUBL Zespół 18/271/0; sygnatura jednostki nieustalona
+1 REPO @R0050@
+1 REPO @R0001@
+1 CHAN
+2 DATE 1 JAN 2027
+3 TIME 11:01:25
 0 @S500001@ SOUR
 1 TITL Brylewski Web Site
 1 AUTH Grzegorz Brylewski
